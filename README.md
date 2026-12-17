@@ -148,7 +148,7 @@ Cite in time order if multiple (A et al. 2023; B et al. 2025).
 **L.9 Do not have more than a couple of dashes (---, --, -) in the paper, unless we absolutely need it. If AI writes any dashes, be sure to remove it.**
 
 
-**L.10** **Do not make claims about what is "commonly assumed" or "widely believed" without a citation.** If you write "X is commonly assumed," a reviewer can always ask: commonly assumed by whom? Either cite a source that establishes the assumption, or rephrase to avoid the claim. For example, instead of "substantially more than commonly assumed," write "a substantial portion of X is recoverable."
+**L.10** **Do not make claims about what is "commonly assumed" or "widely believed" without a citation.** If you write "X is commonly assumed," a reviewer can always ask: commonly assumed by whom? Either cite a source that establishes the assumption, or rephrase to avoid the claim.
 
 
 ## **Figures & Tables**
