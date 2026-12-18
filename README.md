@@ -29,9 +29,6 @@
 **G.4 Do not overclaim.** We are happy with “smaller” contributions but not with exaggerated claims. When not sure, lean on the rigorous side. This sometimes means adding appropriate conditions to your conclusions.
 
 
-**G.5** Make sure the section/subsection length for the core contribution part (e.g., method, benchmark creation process, or empirical analysis, depending on what your claimed contribution is) has appropriate length and detailed enough. After all, it is your core contributions, unless you would like to emphasize that you did not do much (simplicity).
-
-
 ## **Structure & Flow (paragraphs, sections, narrative)**
 
 **S.1** **Place related work before the conclusion by default**, not right after the introduction. In most cases this works better — it preserves the motivation flow from introduction directly into the method, without breaking the narrative. Only put related work after the introduction if you genuinely need it to set up background that the reader cannot follow without; usually that background can fit into the introduction itself. See [ConvNeXt](https://arxiv.org/abs/2201.03545) for an example with related work at the end.
@@ -43,28 +40,31 @@
 **S.3** Don't make the abstract too long. 15-17 lines max (in single column format). [This paper](https://arxiv.org/pdf/2403.08632) only has 10 lines. 
 
 
-**S.4** Do not use too long section/subsection titles, 1-4 words max. Do not use subsubsections. If you need to say a summarizing sentence, say it at the start of the text (maybe bold), not as the title.
+**S.4** Make sure the section/subsection length for the core contribution part (e.g., method, benchmark creation process, or empirical analysis, depending on what your claimed contribution is) has appropriate length and detailed enough. After all, it is your core contributions, unless you would like to emphasize that you did not do much (simplicity).
 
 
-**S.5** Don't try to squeeze things too much now. Don't worry about the 9-page limit until the last *24* hours. Make sure it is good-looking, not too crowded, and can be read without stress.
+**S.5** Do not use too long section/subsection titles, 1-4 words max. Do not use subsubsections. If you need to say a summarizing sentence, say it at the start of the text (maybe bold), not as the title.
 
 
-**S.6** **Do not put method-level details in the introduction.** The intro should convey the high-level problem, motivation, and contributions. Specifics like which data version you use, which tool you apply, or which hyperparameters you choose belong in the method section. If a reader needs context you haven't introduced yet to understand a phrase in your intro, move it later.
+**S.6** Don't try to squeeze things too much now. Don't worry about the 9-page limit until the last *24* hours. Make sure it is good-looking, not too crowded, and can be read without stress.
 
 
-**S.7** **Use engaging, specific section titles instead of generic one-word labels.** Titles like "Analysis," "Applications," or "Interpretability" are vague and forgettable. If a section has a central question or finding, use it as the title. For example: "Where Is the Signal?" instead of "Interpretability," or "Grounding Agent Reviews" instead of "Applications." Question-form titles work especially well for analysis sections.
+**S.7** **Do not put method-level details in the introduction.** The intro should convey the high-level problem, motivation, and contributions. Specifics like which data version you use, which tool you apply, or which hyperparameters you choose belong in the method section. If a reader needs context you haven't introduced yet to understand a phrase in your intro, move it later.
 
 
-**S.8** **The conclusion must go beyond the abstract.** You can briefly restate the key results, but the conclusion must add implications, interpretation, or forward-looking discussion that the abstract does not contain. A conclusion that merely paraphrases the abstract wastes space and reads as filler. Consider using "Conclusion and Discussion" as the section title — this naturally invites deeper reflection and avoids the trap of a pure summary.
+**S.8** **Use engaging, specific section titles instead of generic one-word labels.** Titles like "Analysis," "Applications," or "Interpretability" are vague and forgettable. If a section has a central question or finding, use it as the title. For example: "Where Is the Signal?" instead of "Interpretability," or "Grounding Agent Reviews" instead of "Applications." Question-form titles work especially well for analysis sections.
 
 
-**S.9** **Do not let a single line of text from the previous section spill onto the next page ("widow").** Rewrite to pull it back or push more text forward.
+**S.9** **The conclusion must go beyond the abstract.** You can briefly restate the key results, but the conclusion must add implications, interpretation, or forward-looking discussion that the abstract does not contain. A conclusion that merely paraphrases the abstract wastes space and reads as filler. Consider using "Conclusion and Discussion" as the section title — this naturally invites deeper reflection and avoids the trap of a pure summary.
 
 
-**S.10** **Show failure cases**, especially for VLM, VQA, and generation work. Put them in the appendix (or main body if space allows). Showing failures makes the paper more credible and helps readers see what is actually happening — papers that only show successes look less trustworthy.
+**S.10** **Show failure cases and discuss limitations**, especially for VLM, VQA, and generation work. Put them in the appendix (or main body if space allows). Showing failures makes the paper more credible and helps readers see what is actually happening — papers that only show successes look less trustworthy. Likewise, explicitly discuss the limitations of your work.
 
 
 **S.11** **Do not have a section that contains only one subsection.** A lone subsection is pointless — either remove the subsection heading and merge the content into the section directly, or add at least one more subsection.
+
+
+**S.12** Set a proper paragraph space. Paragraphs should not be too far or too close.
 
 
 ## **Citations & Related Work**
@@ -101,22 +101,16 @@ Cite in time order if multiple (A et al. 2023; B et al. 2025).
 **C.7** Related work should not be too long. Usually, 2-3 solid paragraphs (6-8 lines excluding citations) is enough. 4 is likely max.
 
 
-**C.8** Set a proper paragraph space. Paragraphs should not be too far or too close.
+**C.8** Make sure to have 60+ references at the end. Depending on topics, we may need even more (for more mainstream topics, 90+ is common).
 
 
-**C.9**  Make sure to keep a consistent capitalization format in \\textbf{} paragraph title.
+**C.9** **Do not have duplicate reference entries. This can happen more than we think.**
 
 
-**C.10** Make sure to have 60+ references at the end. Depending on topics, we may need even more (for more mainstream topics, 90+ is common).
+**C.10** Make sure we are citing to the right paper. Sometimes two papers can share the same method name (e.g., XXGPT) but they are different papers.
 
 
-**C.11** **Do not have duplicate reference entries. This can happen more than we think.**
-
-
-**C.12** Make sure we are citing to the right paper. Sometimes two papers can share the same method name (e.g., XXGPT) but they are different papers.
-
-
-**C.13** **Ensure every cited reference actually exists.** Every entry in your `.bib` file must correspond to a real, published or publicly available paper. Verify that the title, authors, and year are correct — do not rely on LLM-generated bib entries without checking. A wrong author, a made-up title, or a non-existent paper in your reference list is a serious error that undermines credibility.
+**C.11** **Ensure every cited reference actually exists.** Every entry in your `.bib` file must correspond to a real, published or publicly available paper. Verify that the title, authors, and year are correct — do not rely on LLM-generated bib entries without checking. A wrong author, a made-up title, or a non-existent paper in your reference list is a serious error that undermines credibility.
 
 
 ## **Language Style & Tone**
@@ -142,13 +136,10 @@ Cite in time order if multiple (A et al. 2023; B et al. 2025).
 **L.7** Do not use contraction (isn't =\> is not, don't =\> do not)
 
 
-**L.8** Install Grammarly extension on web browser and make sure it is working in checking grammar/spelling on Overleaf.
+**L.8 Do not have more than a couple of dashes (---, --, -) in the paper, unless we absolutely need it. If AI writes any dashes, be sure to remove it.**
 
 
-**L.9 Do not have more than a couple of dashes (---, --, -) in the paper, unless we absolutely need it. If AI writes any dashes, be sure to remove it.**
-
-
-**L.10** **Do not make claims about what is "commonly assumed" or "widely believed" without a citation.** If you write "X is commonly assumed," a reviewer can always ask: commonly assumed by whom? Either cite a source that establishes the assumption, or rephrase to avoid the claim.
+**L.9** **Do not make claims about what is "commonly assumed" or "widely believed" without a citation.** If you write "X is commonly assumed," a reviewer can always ask: commonly assumed by whom? Either cite a source that establishes the assumption, or rephrase to avoid the claim.
 
 
 ## **Figures & Tables**
@@ -179,24 +170,30 @@ N.2 Either use numbers that are in a math environment ($82.8$) or not (82.8), bu
 * Don't use, e.g., "GPT-5-thinking" here and "GPT-5 (thinking)" there.   
 
 
+**T.4**  Make sure to keep a consistent capitalization format in \\textbf{} paragraph title.
+
+
+**T.5** **Keep paragraph formatting consistent.** Pick one style (e.g., new line after bold heading vs. continuing on the same line) and use it throughout.
+
+
 ## **Project Hygiene, Tooling & Templates** 
 
-**P.1** Use this [template](https://colab.research.google.com/drive/1qNRjVUKKWr_9oKR1StkBW4ojTWewuq2W?usp=sharing) for your plots. Pay attention to the way it uses ticks, font sizes, grids, legends, etc. You can change the colors.
+**P.1** Sync your Overleaf with Dropbox (and use the Dropbox desktop version) for easier figure updates, and for backup if Overleaf goes down.
 
 
-**P.2** Sync your Overleaf with Dropbox (and use the Dropbox desktop version) for easier figure updates, and for backup if Overleaf goes down.
+**P.2** Use a single .tex file (do not separate into abstract.tex, intro.tex, etc.) so that Overleaf search over the whole paper is possible. Delete any old unused .tex files, as they can be confusing for collaborators.
 
 
-**P.3** Use a single .tex file (do not separate into abstract.tex, intro.tex, etc.) so that Overleaf search over the whole paper is possible. Delete any old unused .tex files, as they can be confusing for collaborators.
+**P.3** Use latex commands for the method name and shortened method name, as they may need to be changed later.
 
 
-**P.4** Use latex commands for the method name and shortened method name, as they may need to be changed later.
+**P.4** **Only one `.tex` file in the root directory, named `main.tex`.** Do not have multiple `.tex` files scattered in the root (e.g., `paper_v2.tex`, `submission_icml.tex`, `old_draft.tex`). If you have different versions for different venues (ICML submission, arXiv version), keep only the current active version as `main.tex`. Back up outdated versions locally and delete them from Overleaf so collaborators are never confused about which file to edit.
 
 
-**P.5** **Only one `.tex` file in the root directory, named `main.tex`.** Do not have multiple `.tex` files scattered in the root (e.g., `paper_v2.tex`, `submission_icml.tex`, `old_draft.tex`). If you have different versions for different venues (ICML submission, arXiv version), keep only the current active version as `main.tex`. Back up outdated versions locally and delete them from Overleaf so collaborators are never confused about which file to edit.
+**P.5** **Remove outdated files.** Old figures, unused `.bib` files, previous submission versions, `rebuttal.tex`, etc. should be removed from the Overleaf project before sharing or submitting. Back up locally first if needed, then delete from Overleaf. A clean project is easier to navigate and less error-prone.
 
 
-**P.6** **Remove outdated files.** Old figures, unused `.bib` files, previous submission versions, `rebuttal.tex`, etc. should be removed from the Overleaf project before sharing or submitting. Back up locally first if needed, then delete from Overleaf. A clean project is easier to navigate and less error-prone.
+**P.6** Install Grammarly extension on web browser and make sure it is working in checking grammar/spelling on Overleaf.
 
 
 ## **Appendix**
@@ -213,13 +210,13 @@ N.2 Either use numbers that are in a math environment ($82.8$) or not (82.8), bu
 **AP.4** **Do not have excessive whitespace around figures.** Figures should be sized and positioned to fill the page naturally.
 
 
-**AP.5** **Keep paragraph formatting consistent.** Pick one style (e.g., new line after bold heading vs. continuing on the same line) and use it throughout.
+**AP.5** **Appendix paragraphs should not all be 1–3 lines.** Merge related points into substantive paragraphs. They can be shorter than main body paragraphs, but should still be real paragraphs.
 
 
-**AP.6** **Appendix paragraphs should not all be 1–3 lines.** Merge related points into substantive paragraphs. They can be shorter than main body paragraphs, but should still be real paragraphs.
+**AP.6** **Consider using `\newpage` at section boundaries to isolate layout impact.** Moving one figure in a figure-heavy appendix often cascades into layout problems on subsequent pages. `\newpage` at section breaks prevents this — but do not use it if it would leave the previous page more than half empty.
 
 
-**AP.7** **Consider using `\newpage` at section boundaries to isolate layout impact.** Moving one figure in a figure-heavy appendix often cascades into layout problems on subsequent pages. `\newpage` at section breaks prevents this — but do not use it if it would leave the previous page more than half empty.
+AP.7 Use "\\section\*{\\Large Appendix}” at the start of appendix. Do not call it “supplementary materials”.
 
 
 ## **LLM Use**
@@ -247,28 +244,31 @@ N.2 Either use numbers that are in a math environment ($82.8$) or not (82.8), bu
 **SUB.1** No grammar/spelling error/typo (no excuse), **including captions (captions are super important to readers and are subject to many last-minute edits; please don’t forget to check again after editing)**. Use Grammarly, ChatGPT, and Gemini to check for this only, each for one pass if there’s enough time.
 
 
-**SUB.2** Get rid of the paragraph ending lines with only 1-3 words by shrinking the paragraph slightly.
+**SUB.2** **No widow lines.** A widow line is the last line of a paragraph that holds only 1-3 words. Get rid of it by shrinking the paragraph slightly.
 
 
-**SUB.3** Make sure each figure/table is at the most easily readable place, considering the position of the text describing it, usually right below the text for the corresponding experiment settings
+**SUB.3** **No widow paragraphs.** A widow paragraph is one whose last line spills alone onto the next page or column (often at the end of a section). Rewrite to pull it back or push more text forward.
 
 
-**SUB.4** Check the appendix, make sure you don’t forget anything there. Any section/subsection cannot be a table/plot only, which comes with no text description.
+**SUB.4** Make sure each figure/table is at the most easily readable place, considering the position of the text describing it, usually right below the text for the corresponding experiment settings
 
 
-**SUB.5** Make the main text *exactly* 8/9 pages as the conference requires, not one line less, not one line more.
+**SUB.5** Check the appendix, make sure you don’t forget anything there. Any section/subsection cannot be a table/plot only, which comes with no text description.
 
 
-**SUB.6** Make sure the abstract in OpenReview is the most up-to-date, not outdated (e.g., version in registering the paper).
+**SUB.6** Make the main text *exactly* 8/9 pages as the conference requires, not one line less, not one line more.
 
 
-**SUB.7** Get rid of latex-related stuff in openreview abstract, e.g., \\citet{}, \\emph{}, \\methodname{}.
+**SUB.7** Make sure the abstract in OpenReview is the most up-to-date, not outdated (e.g., version in registering the paper).
 
 
-**SUB.8** Get rid of all comments made by authors on the PDF.
+**SUB.8** Get rid of latex-related stuff in openreview abstract, e.g., \\citet{}, \\emph{}, \\methodname{}.
 
 
-**SUB.9** Make sure to submit an 8/9-page version to OpenReview 30 minutes before the deadline.
+**SUB.9** Get rid of all comments made by authors on the PDF.
+
+
+**SUB.10** Make sure to submit an 8/9-page version to OpenReview 30 minutes before the deadline.
 
 
 ## **arXiv Submission**
@@ -291,12 +291,6 @@ N.2 Either use numbers that are in a math environment ($82.8$) or not (82.8), bu
 **A.6** **Be aware that the full latex source is publicly visible once the paper is on arXiv**. Remove all unnecessary files, unused figures/PDFs, in Overleaf before submitting (e.g., rebuttal.tex). Delete all LaTeX comments in the main.tex file.
 
 
-**A.7** For most papers we expect to release the code and models under our lab github and huggingface accounts. Contact the PI for details.
-
-
-A.8 Use "\\section\*{\\Large Appendix}” at the start of appendix. Do not call it “supplementary materials”.
-
-
 ## **Code Release**
 
 **C.1** Make the links in the repo clickable, use proper markdown in README,  
@@ -315,6 +309,9 @@ C.5 Use Claude Code for better code file organization & naming, and repo naming.
 
 
 C.6 Use Claude Code for better readme structure. 
+
+
+**C.7** For most papers we expect to release the code and models under our lab github and huggingface accounts. Contact the PI for details.
 
 
 ## **Dissemination**

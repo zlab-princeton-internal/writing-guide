@@ -29,9 +29,6 @@
 **G.4 不要 overclaim。** 我们接受"较小"的贡献，但不接受夸大的 claims。不确定时，倾向严谨。这有时意味着需要给结论加上适当的限定条件。
 
 
-**G.5** 确保核心贡献部分（如方法、benchmark 构建过程或实验分析，取决于你声称的贡献是什么）的 section/subsection 有足够的篇幅和细节。毕竟这是你的核心贡献——除非你想强调你没做太多（简洁性）。
-
-
 ## **结构与行文（段落、章节、叙事）**
 
 **S.1** **默认把 related work 放在 conclusion 之前**，而不是 introduction 后面。大多数情况下这样更好——可以保留从 introduction 到 method 的 motivation flow，不打断叙事。只有当你确实需要 related work 来交代读者必须先了解的背景时，才把它放在 introduction 之后；通常这些背景可以放进 introduction 里。例子参考 [ConvNeXt](https://arxiv.org/abs/2201.03545)，related work 放在了论文末尾。
@@ -43,28 +40,31 @@
 **S.3** Abstract 不要太长。最多 15-17 行（单栏格式）。[这篇论文](https://arxiv.org/pdf/2403.08632) 只有 10 行。
 
 
-**S.4** Section/subsection 标题不要太长，最多 1-4 个词。不要使用 subsubsection。如果需要写总结性的句子，写在正文开头（可以加粗），而不是作为标题。
+**S.4** 确保核心贡献部分（如方法、benchmark 构建过程或实验分析，取决于你声称的贡献是什么）的 section/subsection 有足够的篇幅和细节。毕竟这是你的核心贡献——除非你想强调你没做太多（简洁性）。
 
 
-**S.5** 现阶段不要过度压缩。在最后 *24* 小时之前不要担心 9 页限制。确保版面美观、不拥挤、阅读无压力。
+**S.5** Section/subsection 标题不要太长，最多 1-4 个词。不要使用 subsubsection。如果需要写总结性的句子，写在正文开头（可以加粗），而不是作为标题。
 
 
-**S.6** **不要在 introduction 中放方法层面的细节。** Introduction 应传达高层次的问题、动机和贡献。具体使用哪个数据版本、哪个工具、哪些超参数，属于方法部分。如果读者需要你尚未介绍的背景才能理解 intro 中的某个表述，就把它移到后面。
+**S.6** 现阶段不要过度压缩。在最后 *24* 小时之前不要担心 9 页限制。确保版面美观、不拥挤、阅读无压力。
 
 
-**S.7** **使用引人入胜的、具体的 section 标题，而非笼统的单词标签。** 像 "Analysis"、"Applications"、"Interpretability" 这样的标题模糊且不好记。如果一个 section 有核心问题或发现，就用它作标题。例如：用 "Where Is the Signal?" 代替 "Interpretability"，用 "Grounding Agent Reviews" 代替 "Applications"。问句式标题对分析 section 尤其有效。
+**S.7** **不要在 introduction 中放方法层面的细节。** Introduction 应传达高层次的问题、动机和贡献。具体使用哪个数据版本、哪个工具、哪些超参数，属于方法部分。如果读者需要你尚未介绍的背景才能理解 intro 中的某个表述，就把它移到后面。
 
 
-**S.8** **Conclusion 必须超越 abstract。** 你可以简要重述关键结果，但 conclusion 必须包含 abstract 中没有的 implications、interpretation 或前瞻性讨论。仅仅复述 abstract 的 conclusion 是浪费空间。考虑使用 "Conclusion and Discussion" 作为 section 标题——这自然引导更深入的思考。
+**S.8** **使用引人入胜的、具体的 section 标题，而非笼统的单词标签。** 像 "Analysis"、"Applications"、"Interpretability" 这样的标题模糊且不好记。如果一个 section 有核心问题或发现，就用它作标题。例如：用 "Where Is the Signal?" 代替 "Interpretability"，用 "Grounding Agent Reviews" 代替 "Applications"。问句式标题对分析 section 尤其有效。
 
 
-**S.9** **不要让上一节的单独一行文字溢出到下一页（"widow"）。** 通过改写把它收回来，或把更多文字推过去。
+**S.9** **Conclusion 必须超越 abstract。** 你可以简要重述关键结果，但 conclusion 必须包含 abstract 中没有的 implications、interpretation 或前瞻性讨论。仅仅复述 abstract 的 conclusion 是浪费空间。考虑使用 "Conclusion and Discussion" 作为 section 标题——这自然引导更深入的思考。
 
 
-**S.10** **多展示 failure cases**，尤其是 VLM、VQA、generation 类工作。可以放 appendix，空间够也可以放正文。展示 failures 让论文更可信，也方便读者了解模型实际是什么情况——只展示成功案例的论文反而显得不可信。
+**S.10** **多展示 failure cases，并讨论 limitations**，尤其是 VLM、VQA、generation 类工作。可以放 appendix，空间够也可以放正文。展示 failures 让论文更可信，也方便读者了解模型实际是什么情况——只展示成功案例的论文反而显得不可信。同样，要明确讨论工作的 limitations。
 
 
 **S.11** **不要有只包含一个 subsection 的 section。** 孤零零的 subsection 没有意义——要么去掉 subsection 标题把内容直接合并进 section，要么至少再加一个 subsection。
+
+
+**S.12** 设置合适的段落间距。段落之间不要太远也不要太近。
 
 
 ## **引用与 Related Work**
@@ -101,22 +101,16 @@
 **C.7** Related work 不要太长。通常 2-3 个扎实的段落（6-8 行，不含引用）就够了，4 个段落基本是上限。
 
 
-**C.8** 设置合适的段落间距。段落之间不要太远也不要太近。
+**C.8** 确保参考文献有 60+ 条。根据话题，可能需要更多（主流领域 90+ 很常见）。
 
 
-**C.9** 确保 \\textbf{} 段落标题的大小写格式一致。
+**C.9** **不要有重复的参考文献条目。这比你想象的更容易发生。**
 
 
-**C.10** 确保参考文献有 60+ 条。根据话题，可能需要更多（主流领域 90+ 很常见）。
+**C.10** 确保引用了正确的论文。有时两篇论文可能同名（如 XXGPT），但它们是不同的论文。
 
 
-**C.11** **不要有重复的参考文献条目。这比你想象的更容易发生。**
-
-
-**C.12** 确保引用了正确的论文。有时两篇论文可能同名（如 XXGPT），但它们是不同的论文。
-
-
-**C.13** **确保每条引用的参考文献都真实存在。** `.bib` 文件中的每个条目必须对应一篇真实的、已发表或公开可用的论文。验证标题、作者和年份是否正确——不要依赖 LLM 生成的 bib 条目而不核实。参考文献列表中错误的作者、虚构的标题或不存在的论文是严重错误，会损害可信度。
+**C.11** **确保每条引用的参考文献都真实存在。** `.bib` 文件中的每个条目必须对应一篇真实的、已发表或公开可用的论文。验证标题、作者和年份是否正确——不要依赖 LLM 生成的 bib 条目而不核实。参考文献列表中错误的作者、虚构的标题或不存在的论文是严重错误，会损害可信度。
 
 
 ## **语言风格与语气**
@@ -142,13 +136,10 @@
 **L.7** 不要使用缩写形式（isn't => is not, don't => do not）。
 
 
-**L.8** 在浏览器上安装 Grammarly 扩展，并确保它在 Overleaf 上正常检查语法/拼写。
+**L.8 论文中不要出现超过少量破折号（---、--、-），除非绝对必要。如果 AI 写了破折号，务必删除。**
 
 
-**L.9 论文中不要出现超过少量破折号（---、--、-），除非绝对必要。如果 AI 写了破折号，务必删除。**
-
-
-**L.10** **不要在没有引用的情况下声称什么是 "commonly assumed" 或 "widely believed"。** 如果你写 "X is commonly assumed"，reviewer 随时可以问：谁 commonly assume 了？要么给出确立该假设的引用，要么改写以避免该说法。例如，不写 "substantially more than commonly assumed"，而写 "a substantial portion of X is recoverable"。
+**L.9** **不要在没有引用的情况下声称什么是 "commonly assumed" 或 "widely believed"。** 如果你写 "X is commonly assumed"，reviewer 随时可以问：谁 commonly assume 了？要么给出确立该假设的引用，要么改写以避免该说法。例如，不写 "substantially more than commonly assumed"，而写 "a substantial portion of X is recoverable"。
 
 
 ## **图表**
@@ -179,24 +170,30 @@
 * 不要一处写 "GPT-5-thinking"，另一处写 "GPT-5 (thinking)"。
 
 
+**T.4** 确保 \\textbf{} 段落标题的大小写格式一致。
+
+
+**T.5** **段落格式要统一。** 选一种风格（如加粗标题后另起一行 vs. 接在同一行），全程保持一致。
+
+
 ## **项目规范、工具与模板**
 
-**P.1** 使用这个[模板](https://colab.research.google.com/drive/1qNRjVUKKWr_9oKR1StkBW4ojTWewuq2W?usp=sharing)制作图表。注意它使用刻度、字号、网格、图例等的方式。颜色可以更改。
+**P.1** 将 Overleaf 与 Dropbox 同步（使用 Dropbox 桌面版），便于更新图片，也可在 Overleaf 宕机时作为备份。
 
 
-**P.2** 将 Overleaf 与 Dropbox 同步（使用 Dropbox 桌面版），便于更新图片，也可在 Overleaf 宕机时作为备份。
+**P.2** 使用单个 .tex 文件（不要拆分为 abstract.tex、intro.tex 等），这样 Overleaf 搜索可以覆盖整篇论文。删除所有旧的未使用的 .tex 文件，它们会让协作者困惑。
 
 
-**P.3** 使用单个 .tex 文件（不要拆分为 abstract.tex、intro.tex 等），这样 Overleaf 搜索可以覆盖整篇论文。删除所有旧的未使用的 .tex 文件，它们会让协作者困惑。
+**P.3** 方法名和缩写名使用 LaTeX command，因为后续可能需要修改。
 
 
-**P.4** 方法名和缩写名使用 LaTeX command，因为后续可能需要修改。
+**P.4** **根目录只保留一个 `.tex` 文件，命名为 `main.tex`。** 不要在根目录散放多个 .tex 文件（如 `paper_v2.tex`、`submission_icml.tex`、`old_draft.tex`）。如果有针对不同会议的版本，只保留当前活跃版本作为 `main.tex`，旧版本本地备份后从 Overleaf 删除。
 
 
-**P.5** **根目录只保留一个 `.tex` 文件，命名为 `main.tex`。** 不要在根目录散放多个 .tex 文件（如 `paper_v2.tex`、`submission_icml.tex`、`old_draft.tex`）。如果有针对不同会议的版本，只保留当前活跃版本作为 `main.tex`，旧版本本地备份后从 Overleaf 删除。
+**P.5** **清理过时文件。** 旧图片、未使用的 .bib 文件、之前的投稿版本、rebuttal.tex 等应在分享或投稿前从 Overleaf 项目中移除。需要的话先本地备份再删除。
 
 
-**P.6** **清理过时文件。** 旧图片、未使用的 .bib 文件、之前的投稿版本、rebuttal.tex 等应在分享或投稿前从 Overleaf 项目中移除。需要的话先本地备份再删除。
+**P.6** 在浏览器上安装 Grammarly 扩展，并确保它在 Overleaf 上正常检查语法/拼写。
 
 
 ## **Appendix**
@@ -213,13 +210,13 @@
 **AP.4** **不要在图周围有过多空白。** 图应合理调整大小和位置以自然填充页面。
 
 
-**AP.5** **段落格式要统一。** 选一种风格（如加粗标题后另起一行 vs. 接在同一行），全程保持一致。
+**AP.5** **Appendix 的段落不能全是 1-3 行。** 将相关内容合并为实质性段落。可以比正文短一些，但仍应是真正的段落。
 
 
-**AP.6** **Appendix 的段落不能全是 1-3 行。** 将相关内容合并为实质性段落。可以比正文短一些，但仍应是真正的段落。
+**AP.6** **考虑在 section 边界使用 `\newpage` 来隔离排版影响。** 图表密集的 appendix 中移动一个图经常导致后续页面连锁排版问题。`\newpage` 可以防止这种连锁——但如果会导致前一页超过一半是空白，就不要用。
 
 
-**AP.7** **考虑在 section 边界使用 `\newpage` 来隔离排版影响。** 图表密集的 appendix 中移动一个图经常导致后续页面连锁排版问题。`\newpage` 可以防止这种连锁——但如果会导致前一页超过一半是空白，就不要用。
+**AP.7** Appendix 开头使用 "\\section\*{\\Large Appendix}"。不要称之为 "supplementary materials"。
 
 
 ## **LLM 使用**
@@ -247,28 +244,31 @@
 **SUB.1** 不能有任何语法/拼写错误/typo（没有借口），**包括 caption（caption 对读者非常重要，且经常有最后时刻的修改；编辑后请再次检查）**。使用 Grammarly、ChatGPT 和 Gemini 各检查一遍（如果时间允许）。
 
 
-**SUB.2** 消除段落末尾只有 1-3 个词的行，通过略微压缩段落实现。
+**SUB.2** **不要有 widow line。** Widow line 指段落最后一行只有 1-3 个词。通过略微压缩段落消除。
 
 
-**SUB.3** 确保每个图/表放在最容易阅读的位置，考虑描述它的文字位置，通常紧接在对应实验设置的文字下方。
+**SUB.3** **不要有 widow paragraph。** Widow paragraph 指段落的最后一行单独溢出到下一页或下一栏（常见于 section 结尾）。通过改写把它收回来，或把更多文字推过去。
 
 
-**SUB.4** 检查 appendix，确保没有遗漏。任何 section/subsection 不能只有一个表格/图而没有文字描述。
+**SUB.4** 确保每个图/表放在最容易阅读的位置，考虑描述它的文字位置，通常紧接在对应实验设置的文字下方。
 
 
-**SUB.5** 正文长度 *恰好* 为会议要求的 8/9 页，不多一行也不少一行。
+**SUB.5** 检查 appendix，确保没有遗漏。任何 section/subsection 不能只有一个表格/图而没有文字描述。
 
 
-**SUB.6** 确保 OpenReview 上的 abstract 是最新的，不要是过时版本（如注册论文时的版本）。
+**SUB.6** 正文长度 *恰好* 为会议要求的 8/9 页，不多一行也不少一行。
 
 
-**SUB.7** 清除 OpenReview abstract 中的 LaTeX 内容，如 \\citet{}、\\emph{}、\\methodname{}。
+**SUB.7** 确保 OpenReview 上的 abstract 是最新的，不要是过时版本（如注册论文时的版本）。
 
 
-**SUB.8** 清除 PDF 上作者的所有批注。
+**SUB.8** 清除 OpenReview abstract 中的 LaTeX 内容，如 \\citet{}、\\emph{}、\\methodname{}。
 
 
-**SUB.9** 确保在截止时间前 30 分钟提交一个 8/9 页的版本到 OpenReview。
+**SUB.9** 清除 PDF 上作者的所有批注。
+
+
+**SUB.10** 确保在截止时间前 30 分钟提交一个 8/9 页的版本到 OpenReview。
 
 
 ## **arXiv 投稿**
@@ -291,12 +291,6 @@
 **A.6** **注意论文上 arXiv 后完整的 LaTeX 源码是公开可见的。** 提交前从 Overleaf 中移除所有不必要的文件、未使用的图片/PDF（如 rebuttal.tex）。删除 main.tex 中的所有 LaTeX 注释。
 
 
-**A.7** 大多数论文我们都会在实验室 GitHub 和 HuggingFace 账号下发布代码和模型。详情联系 PI。
-
-
-**A.8** Appendix 开头使用 "\\section\*{\\Large Appendix}"。不要称之为 "supplementary materials"。
-
-
 ## **代码发布**
 
 **C.1** 确保 repo 中的链接可点击，README 使用正确的 markdown 格式。
@@ -315,6 +309,9 @@
 
 
 **C.6** 使用 Claude Code 优化 README 结构。
+
+
+**C.7** 大多数论文我们都会在实验室 GitHub 和 HuggingFace 账号下发布代码和模型。详情联系 PI。
 
 
 ## **传播（Dissemination）**
