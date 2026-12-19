@@ -10,7 +10,7 @@ Zhuang Liu Lab @ Princeton University · By [Zhuang Liu](https://liuzhuang13.git
 
 Good writing boosts the paper's contributions to the scientific community by making your message clear to readers. It often makes a night-and-day difference in how well the work is understood and used. You have put months of hard work into the project, and it is absolutely worth improving the writing.
 
-This guide was written for humans to read. Writing is itself a way of thinking: deciding what to say and how to say it pushes us to understand our own work better. I hope the guide helps you become more detail-oriented, appreciate the writing process, and build your own judgment. AI cannot replace human growth in the writing process.
+This guide was written for humans to read. Writing is itself a way of thinking: deciding what to say and how to say it trains critical thinking and the ability to communicate clearly. I hope the guide helps you become more detail-oriented, appreciate the writing process, and build your own judgment. AI cannot replace human growth in the writing process.
 
 It helps to read through this guide before you start writing, so we can get it right the first time. In our experience, even with a full draft ready, applying it fully often takes at least 5 days of full-time work, so start early.
 
