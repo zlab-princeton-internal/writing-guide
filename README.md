@@ -18,7 +18,7 @@ These are the high-level principles of writing. The sections below give more spe
 
 **G.1** **Keep in mind you are writing for the readers, not writing for yourself.** This is the overall guiding principle. You should make the readers comfortable and able to grab what it is as effortlessly as possible. Most of the requirements below are for this purpose. For example, one straightforward corollary:
 
-* Do not use terminologies or introduce new ones unless *absolutely* necessary. This makes the readers need to decode what it is every time. Most good papers only have one new term (e.g., Transformer, ResNet).   
+* **Do not use terminologies or introduce new ones unless *absolutely* necessary.** This makes the readers need to decode what it is every time. Most good papers only have one new term (e.g., Transformer, ResNet).   
         
       
 
