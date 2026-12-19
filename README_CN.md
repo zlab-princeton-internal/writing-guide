@@ -253,7 +253,7 @@ Zhuang Liu Lab @ Princeton University · By [Zhuang Liu](https://liuzhuang13.git
 **LLM.2** 投稿前先看清该会议对使用 LLM 的规定。不同会议、甚至同一会议的不同分会规定都不一样，有些要求你说明写论文时怎么用了 LLM。
 
 
-**LLM.3** 用 coding agent 检查整个论文项目。按 [AI Paper Checking](https://github.com/zlab-princeton-internal/ai-paper-checking) 的做法：在论文项目文件夹里打开 coding agent（例如 Claude Code、Codex），让它检查论文。它会同时读 .tex 源文件和 PDF，找出语法错误、拼写错误、前后不一致，并逐条对照本指南检查。
+**LLM.3** 用 coding agent 检查整个论文项目。可以考虑使用 [AI Paper Checking](https://github.com/zlab-princeton-internal/ai-paper-checking)：在论文项目文件夹里打开 coding agent（例如 Claude Code、Codex），让它检查论文。它会同时读 .tex 源文件和 PDF，找出语法错误、拼写错误、前后不一致，并逐条对照本指南检查。
 
 
 **LLM.4** 用不止一个强模型或 agent 检查，并且多跑几次（每次开新的 session）。每次运行往往会发现新问题。

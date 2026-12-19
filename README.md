@@ -255,7 +255,7 @@ For anything else you are unsure about regarding formatting, look at [Dataset Bi
 **LLM.2** Before submitting, check the venue's policy on LLM use. Policies differ across venues and even tracks, and some require you to disclose how LLMs were used in writing the paper.
 
 
-**LLM.3** Use a coding agent to check the whole paper project. Follow [AI Paper Checking](https://github.com/zlab-princeton-internal/ai-paper-checking): open a coding agent (e.g., Claude Code, Codex) in your paper's project folder and let it check the paper. It reads the .tex source and the PDF together, and catches grammar errors, typos, inconsistencies, and violations of this guide item by item.
+**LLM.3** Use a coding agent to check the whole paper project. Consider using [AI Paper Checking](https://github.com/zlab-princeton-internal/ai-paper-checking): open a coding agent (e.g., Claude Code, Codex) in your paper's project folder and let it check the paper. It reads the .tex source and the PDF together, and catches grammar errors, typos, inconsistencies, and violations of this guide item by item.
 
 
 **LLM.4** Run the check with more than one strong model or agent, and run it more than once (in a new session each time). Each run tends to find new problems.
