@@ -348,6 +348,18 @@ This is very important. Increasingly, people read materials other than the paper
 
 ---
 
+## Acknowledgements
+
+Many points in this guide are inspired by, or directly taken from, the following resources. I thank the authors for sharing them, and highly recommend reading them in full.
+
+- Simon Peyton Jones, [How to Write a Great Research Paper](https://www.microsoft.com/en-us/research/academic-program/write-great-research-paper/)
+- Bill Freeman, How to Write a Good CVPR Submission ([slides](https://billf.mit.edu/wp-content/uploads/2014/02/cvprPapers.pdf), [talk at CVPR 2018](https://youtu.be/MKUCz_3Ee0A?t=288))
+- Jitendra Malik, How to Write a Good Paper ([talk at CVPR 2018](https://www.youtube.com/watch?v=imEtTnQKt4M))
+- Jia-Bin Huang, [Research 101: Paper Writing with LaTeX](https://www.slideshare.net/slideshow/research-101-paper-writing-with-latex/72377683)
+- Andrej Karpathy, [A Survival Guide to a PhD](http://karpathy.github.io/2016/09/07/phd/)
+
+---
+
 ## TODO
 
 - **Format**: Each rule uses bold for the core rule, followed by a brief explanation in normal text. Examples use collapsible `<details>` sections.

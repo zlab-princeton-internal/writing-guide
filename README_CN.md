@@ -348,6 +348,18 @@
 
 ---
 
+## 致谢
+
+本指南中的很多要点受以下资料启发，或直接取自其中。感谢作者们的分享，我也强烈推荐大家完整阅读这些资料。
+
+- Simon Peyton Jones, [How to Write a Great Research Paper](https://www.microsoft.com/en-us/research/academic-program/write-great-research-paper/)
+- Bill Freeman, How to Write a Good CVPR Submission（[slides](https://billf.mit.edu/wp-content/uploads/2014/02/cvprPapers.pdf)，[CVPR 2018 talk](https://youtu.be/MKUCz_3Ee0A?t=288)）
+- Jitendra Malik, How to Write a Good Paper（[CVPR 2018 talk](https://www.youtube.com/watch?v=imEtTnQKt4M)）
+- Jia-Bin Huang, [Research 101: Paper Writing with LaTeX](https://www.slideshare.net/slideshow/research-101-paper-writing-with-latex/72377683)
+- Andrej Karpathy, [A Survival Guide to a PhD](http://karpathy.github.io/2016/09/07/phd/)
+
+---
+
 ## TODO
 
 - **格式统一**：每条规则用粗体写核心要求，后跟正常字体的简短解释。示例用可折叠的 `<details>` 展示。
