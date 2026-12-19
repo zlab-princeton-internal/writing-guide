@@ -100,7 +100,7 @@ These are the high-level principles of writing. The sections below give more spe
 **L.7** Use a consistent simple present tense in each section, except maybe for related work, you may choose to use the past tense (but simple present still works).
 
 
-**L.8** Do not use contraction (isn't =\> is not, don't =\> do not)
+**L.8** Do not use contraction (isn't =\> is not, don't =\> do not).
 
 
 **L.9** When an abbreviation appears for the first time, you need to say the full name. Do not assume readers know what it is. Unless it is a one with a citation to a specific previous work.
