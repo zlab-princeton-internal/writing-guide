@@ -1,4 +1,6 @@
-**Writing Guide - Zhuang Liu Lab @ Princeton University**
+# Writing Guide
+
+Zhuang Liu Lab @ Princeton University
 
 *By [Zhuang Liu](https://liuzhuang13.github.io/)*
 
@@ -8,195 +10,202 @@
 
 > This guide is intended for [Zhuang Liu](https://liuzhuang13.github.io/)'s group members. Others are welcome to adopt or adapt it for their own use.
 
-**Good writing boosts the paper's contributions to the scientific community by providing more clarity on your messages. For your own benefit, good writing helps the work disseminate, and it is often a night-and-day difference. You've put in months of hard work on the project, and it is absolutely worth it to improve the writing by following this guide.**
+Good writing makes your contributions clear to readers, and it often makes a night-and-day difference in how well the work is understood and used. You have put months of hard work into the project, and it is absolutely worth improving the writing.
 
-**1\. Please read through this guide before you start writing, so we get it right the first time.**   
-**2\. Even with a full draft ready, in past students’ experience, it can take at least 5 days’ full-time work to meet all requirements. Please go through each requirement very carefully, and start early.**
+1\. Please read through this guide before you start writing, so we get it right the first time.   
+2\. Even with a full draft ready, in past students’ experience, it can take at least 5 days’ full-time work to apply this guide fully. Please check each item carefully, and start early.  
+3\. If you are new to research (e.g., an intern), have your collaborators review your posts and other public materials before they go out.
 
-# **Focus - Readers & Core Contributions & Evidence**
+## **General Principles**
 
-**G.1 Keep in mind you are writing for the readers, not writing for yourself.** This is the overall guiding principle. You should make the readers comfortable and able to grab what it is as effortlessly as possible. Most of the requirements below are for this purpose. For example, one straightforward corollary:
+These are the high-level principles of writing. The sections below give more specific rules.
+
+**G.1** **Keep in mind you are writing for the readers, not writing for yourself.** This is the overall guiding principle. You should make the readers comfortable and able to grab what it is as effortlessly as possible. Most of the requirements below are for this purpose. For example, one straightforward corollary:
 
 * Do not use terminologies or introduce new ones unless *absolutely* necessary. This makes the readers need to decode what it is every time. Most good papers only have one new term (e.g., Transformer, ResNet).   
         
       
+
+
 **G.2** **Make it very clear what your most significant contributions are.** Say it very explicitly and concisely, and do not let the readers guess or parse. This should typically be describable in 2-3 sentences. You don't have to do a contribution item list at the end of the intro, though. Discuss it explicitly and in a structured manner in the abstract and introduction. Repeat/paraphrase at other places multiple times.
 
 
-**G.3 Make sure the majority of your experiments are evidence to support the core contributions, not other “interesting” side analysis/phenomenon.** Make sure they are solid enough to convince the readers about your core contributions & findings. Usually, this means various datasets/settings and comparisons with all the essential baselines, all to support the core claims.
+**G.3** **Tell a story with a conflict.** A good paper reads like a story, and every good story needs a conflict. In the motivation part (abstract and introduction), build up a real tension the reader cannot ignore: an existing approach that falls short in an important way, two goals that seem impossible to satisfy at once, or a widely held belief that the evidence contradicts. Make the reader feel there is no easy way around it and something has to give. Then introduce your work as the resolution. See [ConvNeXt](https://arxiv.org/abs/2201.03545), [DyT](https://arxiv.org/abs/2503.10622), and [Rethinking Pruning](https://arxiv.org/abs/1810.05270) for examples.
 
 
-**G.4 Do not overclaim.** We are happy with “smaller” contributions but not with exaggerated claims. When not sure, lean on the rigorous side. This sometimes means adding appropriate conditions to your conclusions.
+**G.4** **Make sure the majority of your experiments are evidence to support the core contributions, not other “interesting” side analysis/phenomenon.** Make sure they are solid enough to convince the readers about your core contributions & findings. Usually, this means various datasets/settings and comparisons with all the essential baselines, all to support the core claims.
 
 
-**G.5 Tell a story with a conflict.** A good paper reads like a story, and every good story needs a conflict. In the motivation part (abstract and introduction), build up a real tension the reader cannot ignore: an existing approach that falls short in an important way, two goals that seem impossible to satisfy at once, or a widely held belief that the evidence contradicts. Make the reader feel there is no easy way around it and something has to give. Then introduce your work as the resolution. See [ConvNeXt](https://arxiv.org/abs/2201.03545), [DyT](https://arxiv.org/abs/2503.10622), and [Rethinking Pruning](https://arxiv.org/abs/1810.05270) for examples.
+**G.5** **Do not overclaim.** We are happy with “smaller” contributions but not with exaggerated claims. When not sure, lean on the rigorous side. This sometimes means adding appropriate conditions to your conclusions.
 
 
-## **Structure & Flow (paragraphs, sections, narrative)**
+## **Structure**
 
-**S.1** **Place related work before the conclusion by default**, not right after the introduction. In most cases this works better — it preserves the motivation flow from introduction directly into the method, without breaking the narrative. Only put related work after the introduction if you genuinely need it to set up background that the reader cannot follow without; usually that background can fit into the introduction itself. See [ConvNeXt](https://arxiv.org/abs/2201.03545) for an example with related work at the end.
+**S.1** Keep the abstract within 15-17 lines (in single column format). [This paper](https://arxiv.org/pdf/2403.08632) only has 10 lines. 
 
 
-**S.2** Most of your paragraphs should be 5-8 lines long (excluding citations). 9 lines are close to the maximum acceptable. Each paragraph should be about a single point, and a reader should be able to summarize each paragraph in one short sentence effortlessly. If not, split it. If a paragraph is less than 3 lines, merge it with the other paragraph.
+**S.2** **Do not put method-level details in the introduction.** The intro should convey the high-level problem, motivation, and contributions. Specifics like which data version you use, which tool you apply, or which hyperparameters you choose belong in the method section. If a reader needs context you haven't introduced yet to understand a phrase in your intro, move it later.
 
 
-**S.3** Don't make the abstract too long. 15-17 lines max (in single column format). [This paper](https://arxiv.org/pdf/2403.08632) only has 10 lines. 
+**S.3** Make sure the section/subsection length for the core contribution part (e.g., method, benchmark creation process, or empirical analysis, depending on what your claimed contribution is) has appropriate length and detailed enough. After all, it is your core contributions, unless you would like to emphasize that you did not do much (simplicity).
 
 
-**S.4** Make sure the section/subsection length for the core contribution part (e.g., method, benchmark creation process, or empirical analysis, depending on what your claimed contribution is) has appropriate length and detailed enough. After all, it is your core contributions, unless you would like to emphasize that you did not do much (simplicity).
+**S.4** Show failure cases, especially for VLM, VQA, and generation work. Put them in the appendix (or main body if space allows). Failure cases help readers see what the method actually does and where it breaks, which makes the contribution more useful to them.
 
 
-**S.5** Do not use too long section/subsection titles, 1-4 words max. Do not use subsubsections. If you need to say a summarizing sentence, say it at the start of the text (maybe bold), not as the title.
+**S.5** Explicitly discuss the limitations of your work.
 
 
-**S.6** Don't try to squeeze things too much now. Don't worry about the 9-page limit until the last *24* hours. Make sure it is good-looking, not too crowded, and can be read without stress.
+**S.6** I recommend placing related work before the conclusion by default, rather than right after the introduction. In most cases this preserves the motivation flow from the introduction directly into the method, without breaking the narrative. Put related work after the introduction only if the reader genuinely needs that background first; usually it can fit into the introduction itself. See [ConvNeXt](https://arxiv.org/abs/2201.03545) for an example with related work at the end.
 
 
-**S.7** **Do not put method-level details in the introduction.** The intro should convey the high-level problem, motivation, and contributions. Specifics like which data version you use, which tool you apply, or which hyperparameters you choose belong in the method section. If a reader needs context you haven't introduced yet to understand a phrase in your intro, move it later.
+**S.7** Keep related work short: usually 2-3 solid paragraphs (6-8 lines excluding citations), 4 at most. Start each topic with `\paragraph{}`, not a subsection.
 
 
-**S.8** **Use engaging, specific section titles instead of generic one-word labels.** Titles like "Analysis," "Applications," or "Interpretability" are vague and forgettable. If a section has a central question or finding, use it as the title. For example: "Where Is the Signal?" instead of "Interpretability," or "Grounding Agent Reviews" instead of "Applications." Question-form titles work especially well for analysis sections.
+**S.8** **The conclusion must go beyond the abstract.** You can briefly restate the key results, but the conclusion must add implications, interpretation, or forward-looking discussion that the abstract does not contain. A conclusion that merely paraphrases the abstract wastes space and reads as filler. Consider using "Conclusion and Discussion" as the section title — this naturally invites deeper reflection and avoids the trap of a pure summary.
 
 
-**S.9** **The conclusion must go beyond the abstract.** You can briefly restate the key results, but the conclusion must add implications, interpretation, or forward-looking discussion that the abstract does not contain. A conclusion that merely paraphrases the abstract wastes space and reads as filler. Consider using "Conclusion and Discussion" as the section title — this naturally invites deeper reflection and avoids the trap of a pure summary.
+**S.9** Consider short, specific titles for method and analysis sections. Standard titles like "Introduction," "Related Work," and "Experiments" are fine. For method and analysis sections, consider a question or a short description of what you do instead of a generic label, e.g., "What Do Normalization Layers Do?" in [DyT](https://arxiv.org/abs/2503.10622) or "Modernizing a ConvNet: a Roadmap" in [ConvNeXt](https://arxiv.org/abs/2201.03545).
 
 
-**S.10** **Show failure cases and discuss limitations**, especially for VLM, VQA, and generation work. Put them in the appendix (or main body if space allows). Showing failures makes the paper more credible and helps readers see what is actually happening — papers that only show successes look less trustworthy. Likewise, explicitly discuss the limitations of your work.
+**S.10** Do not use subsubsections, and do not have a section that contains only one subsection. A lone subsection is pointless — either remove the subsection heading and merge the content into the section directly, or add at least one more subsection.
 
 
-**S.11** **Do not have a section that contains only one subsection.** A lone subsection is pointless — either remove the subsection heading and merge the content into the section directly, or add at least one more subsection.
+**S.11** **Each paragraph should be about a single point, and a reader should be able to summarize each paragraph in one short sentence effortlessly.** If not, split it.
 
 
-**S.12** Set a proper paragraph space. Paragraphs should not be too far or too close.
+**S.12** Most of your paragraphs should be 5-8 lines long in single-column format, or at most about 14 lines in double-column format (excluding citations). If a paragraph is less than 3 lines, merge it with the other paragraph.
 
 
-## **Citations & Related Work**
+## **Language**
 
-**C.1** Make sure to get all citations precise, i.e., it is relevant to the thing you are saying and also more relevant than the ones you don't cite (i.e., they are relevant and the most relevant). Make sure to use \\citet and \\citep correctly:
-* **\\citep** = the citation is NOT a sentence component. "...as shown in prior work \\citep{tong2024}" renders as "...as shown in prior work (Tong et al., 2024)"
-* **\\citet** = the citation IS a sentence component. "\\citet{tong2024} show that..." renders as "Tong et al. (2024) show that..."
-* Simple test: if you remove the citation and the sentence is still grammatically complete, use \\citep. If removing it breaks the sentence, use \\citet.
+**L.1** **Cut/shorten a word or phrase without losing any meaning, whenever you can, e.g., "xx is a method that does ..." → "xx does ...", or "in order to" → "to".**
 
-Cite in time order if multiple (A et al. 2023; B et al. 2025).
 
+**L.2** Use a mix of long and short sentences. Do not overuse "which", "that", "and", "xxing (e.g., highlighting, demonstrating). You can start a new sentence in such cases.
 
-**C.2** For related works, use **\\paragraph{}** to set topic titles, not subsections.
 
+**L.3** **Do not use objectively good words to describe your contribution, e.g., novel, critical, great.** This does not boost the readers' perception of the work. You can use words like new, comprehensive, if applicable.
 
-**C.3** Citation density should be healthy, not too many, not too few, not too heavy at certain places, and too light at others.
 
+**L.4** Do not make claims about what is "commonly assumed" or "widely believed" without a citation. Without a citation, readers have no way to check whether the assumption is real. Either cite a source that establishes the assumption, or rephrase to avoid the claim.
 
-**C.4 For citation format, look at [this paper](https://arxiv.org/pdf/2403.08632) for reference.**
 
-* **For conferences like CVPR, ICML, only use the 4-letter abbreviation, not the full name.**   
-* **Delete the page/volume info, etc, for all entries.**  
-* **For conferences we should use @inproceedings, and for arXiv use @article, for the bib entry.**   
-* **Check if a paper has a published version. If there is, use it in .bib instead of the arXiv version.**  
-* **Get BibTeX entries from Google Scholar (closest to our format), then modify to match the rules above. Avoid arXiv or Semantic Scholar — their formats are inconsistent.**
+**L.5** Avoid clichéd, AI-sounding words, e.g., delve, underscore. Use plain and specific words instead.
 
 
-**C.5** If you are unsure about anything regarding formatting, check what [this paper](https://arxiv.org/pdf/2403.08632) did. Use a soft color for citations (no red, pink, or light green). You can use the blue color of the referred paper - download the LaTeX files from arXiv.
-
-
-**C.6** Make sure to have a white space between citations and text. It's easy to miss some even if you are aware.
-
-
-**C.7** Related work should not be too long. Usually, 2-3 solid paragraphs (6-8 lines excluding citations) is enough. 4 is likely max.
-
-
-**C.8** Make sure to have 60+ references at the end. Depending on topics, we may need even more (for more mainstream topics, 90+ is common).
-
-
-**C.9** **Do not have duplicate reference entries. This can happen more than we think.**
-
-
-**C.10** Make sure we are citing to the right paper. Sometimes two papers can share the same method name (e.g., XXGPT) but they are different papers.
-
-
-**C.11** **Ensure every cited reference actually exists.** Every entry in your `.bib` file must correspond to a real, published or publicly available paper. Verify that the title, authors, and year are correct — do not rely on LLM-generated bib entries without checking. A wrong author, a made-up title, or a non-existent paper in your reference list is a serious error that undermines credibility.
-
-
-## **Language Style & Tone**
-
-**L.1** Cut/shorten a word or phrase without losing any meaning, whenever you can. e.g., xx is a method that does .... -\> xx does …
-
-
-**L.2** Avoid clichéd, AI-sounding words, e.g., delve. Use plain and specific words instead.
-
-
-**L.3** Use a mix of long and short sentences. Do not overuse "which", "that", "and", "xxing (e.g., highlighting, demonstrating). You can start a new sentence in such cases.
-
-
-**L.4** Use a consistent simple present tense in each section, except maybe for related work, you may choose to use the past tense (but simple present still works).
-
-
-**L.5** Do not use objectively good words to describe your contribution, e.g., novel, critical, great. This does not boost the readers' perception of the work. You can use words like new, comprehensive, if applicable.
-
-
-**L.6** Do not bold text if it is not necessary. Do not capitalize the first letters of words/sentences if not necessary. Too many capital letters look messy. For example, capitalization is usually not required after "-" or ":".
+**L.6** Use a consistent simple present tense in each section, except maybe for related work, you may choose to use the past tense (but simple present still works).
 
 
 **L.7** Do not use contraction (isn't =\> is not, don't =\> do not)
 
 
-**L.8 Do not have more than a couple of dashes (---, --, -) in the paper, unless we absolutely need it. If AI writes any dashes, be sure to remove it.**
+**L.8** When an abbreviation appears for the first time, you need to say the full name. Do not assume readers know what it is. Unless it is a one with a citation to a specific previous work.
 
 
-**L.9** **Do not make claims about what is "commonly assumed" or "widely believed" without a citation.** If you write "X is commonly assumed," a reviewer can always ask: commonly assumed by whom? Either cite a source that establishes the assumption, or rephrase to avoid the claim.
+**L.9** Use "i.e." (that is) and "e.g." (for example) correctly, and do not mix them up. Write them with periods and follow them with a comma, e.g., "e.g., ImageNet".
 
 
-## **Figures & Tables**
-
-Figures and tables are so important that they deserve their own guide. See the dedicated [**Figure & Table Guide**](https://github.com/zlab-princeton-internal/figure-guide) — it covers font, format, visual style, layout, plots, and more.
+**L.10** **No grammar/spelling error/typo, including captions.** Captions are super important to readers and are subject to many last-minute edits; please don’t forget to check again after editing. Use Grammarly and the checks in [LLM Use](#llm-use) to catch them.
 
 
-## **Numbers & Precision**
+## **Formatting**
 
-**N.1** Use the right precision for results. In almost all cases, 81.23% is not necessary; just do 81.2%.
-
-
-N.2 Either use numbers that are in a math environment ($82.8$) or not (82.8), but consistently.
-
-
-## **Terminology, Abbreviations & Consistency**
-
-**T.1** When an abbreviation appears for the first time, you need to say the full name. Do not assume readers know what it is. Unless it is a one with a citation to a specific previous work.
-
-
-**T.2** Use the correct expression for "i.e.", "e.g.".
-
-
-**T.3** Be consistent in your writing. 
+**F.1** **Be consistent in your writing.** 
 
 * Either use italic for "e.g." or not, but pick one throughout the whole paper.   
 * Don't use short and long dashes alternatively.  
-* Don't use, e.g., "GPT-5-thinking" here and "GPT-5 (thinking)" there.   
+* Don't use, e.g., "GPT-6" here and "GPT 6" there, or "pre-training" here and "pretraining" there.   
 
 
-**T.4**  Make sure to keep a consistent capitalization format in \\textbf{} paragraph title.
+**F.2** Do not have more than a couple of dashes (--- or --) in the paper, unless we absolutely need it. If AI writes any dashes, be sure to remove it.
 
 
-**T.5** **Keep paragraph formatting consistent.** Pick one style (e.g., new line after bold heading vs. continuing on the same line) and use it throughout.
+**F.3** Use bold only where necessary. It is easy to overuse, e.g., bolding whole sentences or several phrases in a paragraph for emphasis. When too much is bold, nothing stands out.
 
 
-## **Project Hygiene, Tooling & Templates** 
-
-**P.1** Sync your Overleaf with Dropbox (and use the Dropbox desktop version) for easier figure updates, and for backup if Overleaf goes down.
+**F.4** Capitalize the first letter only where needed: sentence starts, titles, and proper nouns. Elsewhere, do not capitalize, e.g., after a dash (—), a colon (:), or a list number, and in table headers and figure labels. Too many capital letters look messy.
 
 
-**P.2** Use a single .tex file (do not separate into abstract.tex, intro.tex, etc.) so that Overleaf search over the whole paper is possible. Delete any old unused .tex files, as they can be confusing for collaborators.
+**F.5** For paragraph titles, we recommend `\renewcommand{\paragraph}[1]{\vspace{1.25mm}\noindent\textbf{#1}}` (from [MAE](https://arxiv.org/abs/2111.06377)) for smoother spacing, and capitalizing only the first word, e.g., "Mask sampling strategy." Keep the format consistent.
 
 
-**P.3** Use latex commands for the method name and shortened method name, as they may need to be changed later.
+**F.6** Use the right precision for results. In almost all cases, 81.23% is not necessary; just do 81.2%.
 
 
-**P.4** **Only one `.tex` file in the root directory, named `main.tex`.** Do not have multiple `.tex` files scattered in the root (e.g., `paper_v2.tex`, `submission_icml.tex`, `old_draft.tex`). If you have different versions for different venues (ICML submission, arXiv version), keep only the current active version as `main.tex`. Back up outdated versions locally and delete them from Overleaf so collaborators are never confused about which file to edit.
+**F.7** Either use numbers in a math environment ($82.8$) or not (82.8), but consistently. You may use one style in tables and the other in the main text, as long as each is consistent throughout.
 
 
-**P.5** **Remove outdated files.** Old figures, unused `.bib` files, previous submission versions, `rebuttal.tex`, etc. should be removed from the Overleaf project before sharing or submitting. Back up locally first if needed, then delete from Overleaf. A clean project is easier to navigate and less error-prone.
+## **Layout**
+
+Handle these last, once the content is final, since earlier edits can shift the layout.
+
+**LA.1** While drafting, do not squeeze content to fit the page limit. Deal with the limit only in the last 24 hours. Until then, keep the paper uncrowded and easy to read.
 
 
-**P.6** Install Grammarly extension on web browser and make sure it is working in checking grammar/spelling on Overleaf.
+**LA.2** Make sure each figure/table is at the most easily readable place, considering the position of the text describing it, usually right below the text for the corresponding experiment settings.
+
+
+**LA.3** Check the spacing around paragraphs after LaTeX's automatic layout. Near the end of a page, or around figures and captions, it can leave a large gap or squeeze things too tightly. Fix these manually, e.g., by moving the figure or adjusting `\vspace`.
+
+
+**LA.4** **No widow lines or widow paragraphs.** A widow line is the last line of a paragraph that holds only 1-3 words; shrink the paragraph slightly to remove it. A widow paragraph is one whose last line spills alone onto the next page or column; rewrite to pull it back or push more text forward. `\usepackage{microtype}` can help.
+
+
+## **Figures**
+
+Figures and tables are so important that they deserve their own guide. See the dedicated [Figure & Table Guide](https://github.com/zlab-princeton-internal/figure-guide) — it covers font, format, visual style, layout, plots, and more.
+
+
+## **Citations**
+
+**C.1** **Make sure to get all citations precise, i.e., it is relevant to the thing you are saying and also more relevant than the ones you don't cite (i.e., they are relevant and the most relevant).**
+
+
+**C.2** **Verify every reference.** It must be a real paper with the correct title, authors, and year, and it must be the paper you mean, since two papers can share a method name (e.g., XXGPT). Do not trust LLM-generated bib entries without checking.
+
+
+**C.3** As a reference point, most of our papers have 60+ references, and papers on mainstream topics often have 90+. Thorough citations give prior work proper credit and help readers see where your contribution fits.
+
+
+**C.4** Citation density should be healthy, not too many, not too few, not too heavy at certain places, and too light at others.
+
+
+**C.5** **Make sure to use \\citet and \\citep correctly:**
+* **\\citep** = the citation is NOT a sentence component. "...as shown in prior work \\citep{tong2024}" renders as "...as shown in prior work (Tong et al., 2024)"
+* **\\citet** = the citation IS a sentence component. "\\citet{tong2024} show that..." renders as "Tong et al. (2024) show that..."
+* Simple test: if you remove the citation and the sentence is still grammatically complete, use \\citep. If removing it breaks the sentence, use \\citet.
+
+
+**C.6** **Follow these rules for reference format** (your `.bib` entries), for a clean, easy-to-read reference list:
+
+* For conferences like CVPR, ICML, only use the 4-letter abbreviation, not the full name.
+* Delete the page/volume info, etc, for all entries.
+* For conferences we should use @inproceedings, and for arXiv use @article, for the bib entry.
+* Check if a paper has a published version. If there is, use it in .bib instead of the arXiv version.
+* Get BibTeX entries from Google Scholar (closest to our format), then modify to match the rules above. Avoid arXiv or Semantic Scholar — their formats are inconsistent.
+
+For anything else you are unsure about regarding formatting, look at [Dataset Bias](https://arxiv.org/pdf/2403.08632) and [MAE](https://arxiv.org/abs/2111.06377) to see what it looks like. MAE covers many cases and has many figures and tables.
+
+
+**C.7** Do not have duplicate reference entries. This can happen more than we think.
+
+
+**C.8** Make sure to have a white space between citations and text. It's easy to miss some even if you are aware.
+
+
+**C.9** Cite in time order if multiple (A et al. 2023; B et al. 2025).
+
+
+**C.10** Use a soft color for citations (no red, pink, or light green), e.g., the blue used in [MAE](https://arxiv.org/abs/2111.06377):
+
+```latex
+\usepackage{xcolor}
+\usepackage[pagebackref=false, breaklinks=true, colorlinks,
+            citecolor=citecolor, linkcolor=linkcolor, bookmarks=false]{hyperref}
+\definecolor{citecolor}{HTML}{0071BC} % citation links
+\definecolor{linkcolor}{HTML}{ED1C24} % internal links (refs, TOC, etc.)
+```
 
 
 ## **Appendix**
@@ -204,152 +213,137 @@ N.2 Either use numbers that are in a math environment ($82.8$) or not (82.8), bu
 **AP.1** **Apply the same writing and layout standards to the appendix as to the main body.** All rules in this guide — layout, figures, formatting, paragraph structure — apply equally.
 
 
-**AP.2** **If the appendix is long (>5 pages), add a table of contents at the beginning.** Use `\minitoc` or a manual list with `\hyperref` links to each appendix section.
+**AP.2** Check that everything the main text refers to in the appendix (e.g., "see Appendix B") actually exists, and that numbers and names updated in the main text are also updated in the appendix.
 
 
-**AP.3** **Do not have a page with a single small figure and large whitespace.** Combine it with another figure, add text around it, or resize it.
+**AP.3** Every section/subsection should have some text describing it, not just a table or plot.
 
 
-**AP.4** **Do not have excessive whitespace around figures.** Figures should be sized and positioned to fill the page naturally.
+**AP.4** Appendix paragraphs should not all be 1–3 lines. Merge related points into substantive paragraphs. They can be shorter than main body paragraphs, but should still be real paragraphs.
 
 
-**AP.5** **Appendix paragraphs should not all be 1–3 lines.** Merge related points into substantive paragraphs. They can be shorter than main body paragraphs, but should still be real paragraphs.
+**AP.5** **Do not have a page with a single small figure or table and large whitespace.** This happens easily in the appendix, which has many figures and tables but little text, so LaTeX's automatic placement often leaves such pages. Either make the figures and tables fill the page, or adjust the layout manually (e.g., combine figures, add text, or resize).
 
 
-**AP.6** **Consider using `\newpage` at section boundaries to isolate layout impact.** Moving one figure in a figure-heavy appendix often cascades into layout problems on subsequent pages. `\newpage` at section breaks prevents this — but do not use it if it would leave the previous page more than half empty.
+**AP.6** Consider using `\newpage` at section boundaries to isolate layout impact. Moving one figure in a figure-heavy appendix often cascades into layout problems on subsequent pages. `\newpage` at section breaks prevents this — but do not use it if it would leave the previous page more than half empty.
 
 
-AP.7 Use "\\section\*{\\Large Appendix}” at the start of appendix. Do not call it “supplementary materials”.
+**AP.7** If the appendix is long (>5 pages), add a table of contents at the beginning. Use `\minitoc` or a manual list with `\hyperref` links to each appendix section.
+
+
+**AP.8** I recommend starting the appendix with `\section*{\Large Appendix}` and calling it "Appendix" rather than "supplementary materials".
+
+
+## **Project Setup**
+
+**P.1** **I recommend syncing your Overleaf project with Dropbox (and using the Dropbox desktop app).** Figures you save locally then appear in Overleaf automatically, with no manual uploading. It also gives you a backup if Overleaf goes down.
+
+
+**P.2** I recommend using a single .tex file named `main.tex` (not abstract.tex, intro.tex, etc.). It makes searching and navigating the whole paper much easier. Even a very long or complex table is better kept in the main file.
+
+
+**P.3** Use latex commands for the method name and shortened method name, as they may need to be changed later, e.g., `\newcommand{\method}{MethodName\xspace}` (with `\usepackage{xspace}`, so a space follows automatically).
+
+
+**P.4** Remove outdated files (old figures, unused `.tex` and `.bib` files, previous versions such as `paper_v2.tex` or `submission_icml.tex`, `rebuttal.tex`, etc.) from the Overleaf project, so collaborators do not get confused or accidentally edit an old file. Back up locally first if needed.
+
+
+**P.5** Install Grammarly extension on web browser and make sure it is working in checking grammar/spelling on Overleaf.
 
 
 ## **LLM Use**
 
-**G.0** Do not copy-paste whole paragraphs; only take suggestions.
+**LLM.1** **I recommend not letting LLMs or coding agents (e.g., Claude Code, Codex) edit your text directly.** Ask for suggestions instead, and use your own judgement on which ones to take.
 
 
-**G.1** Use discretion and judgement when incorporating LLM suggestions. 
+**LLM.2** Before submitting, check the venue's policy on LLM use. Policies differ across venues and even tracks, and some require you to disclose how LLMs were used in writing the paper.
 
 
-**G.2** Send both the PDF and the .tex file to GPT. Use this prompt at least “Please find all grammar/punctuation errors, typos, and inconsistencies. Go through the paper very carefully.” Claude Code and Codex are also good at this task.
+**LLM.3** Use a coding agent to check the whole paper project. Follow [AI Paper Checking](https://github.com/zlab-princeton-internal/ai-paper-checking): open a coding agent (e.g., Claude Code, Codex) in your paper's project folder and let it check the paper. It reads the .tex source and the PDF together, and catches grammar errors, typos, inconsistencies, and violations of this guide item by item.
 
 
-**G.3** For the process above, use multiple LLMs (GPT-Pro, GPT-Thinking, GPT-instant, Gemini-Pro, Gemini-Thinking, Gemini-Fast, Claude, etc.). For really good models like GPT-Pro, you can use it iteratively (open a new conversation) - it will find new problems in 2nd, 3rd runs.
+**LLM.4** Run the check with more than one strong model or agent, and run it more than once (in a new session each time). Each run tends to find new problems.
 
 
-**G.4** Send each individual paragraph (including all captions and appendix), use this prompt at least “Please propose revision suggestions minimally/only when very necessary”.
+**LLM.5** For wording, send individual paragraphs (including all captions and appendix) to a strong model, using at least this prompt: "Please propose revision suggestions minimally/only when very necessary".
 
 
-**G.5** Send both the PDF and the .tex file to GPT. Copy all of this writing requirement document and ask the model to “check the paper carefully with this requirement document, item by item”. 
+## **Submission**
+
+**SUB.1** For conference submissions, make the main text exactly fill the page limit, not one line less, not one line more. arXiv versions do not need to.
 
 
-## **Conference Submission:**
-
-**SUB.1** No grammar/spelling error/typo (no excuse), **including captions (captions are super important to readers and are subject to many last-minute edits; please don’t forget to check again after editing)**. Use Grammarly, ChatGPT, and Gemini to check for this only, each for one pass if there’s enough time.
+**SUB.2** Keep the abstract on OpenReview and arXiv in sync with the final PDF, which often changes at the last minute. Remove LaTeX commands (e.g., \\citet{}, \\emph{}, \\methodname{}), and check that math symbols and links display properly.
 
 
-**SUB.2** **No widow lines.** A widow line is the last line of a paragraph that holds only 1-3 words. Get rid of it by shrinking the paragraph slightly.
+**SUB.3** Remove all author comments from the PDF (a switch like `\commentsfalse` in [Useful LaTeX commands](#useful-latex-commands) hides them at once), and all LaTeX comments and unused files from the source. The full LaTeX source is public once the paper is on arXiv.
 
 
-**SUB.3** **No widow paragraphs.** A widow paragraph is one whose last line spills alone onto the next page or column (often at the end of a section). Rewrite to pull it back or push more text forward.
-
-
-**SUB.4** Make sure each figure/table is at the most easily readable place, considering the position of the text describing it, usually right below the text for the corresponding experiment settings
-
-
-**SUB.5** Check the appendix, make sure you don’t forget anything there. Any section/subsection cannot be a table/plot only, which comes with no text description.
-
-
-**SUB.6** Make the main text *exactly* 8/9 pages as the conference requires, not one line less, not one line more.
-
-
-**SUB.7** Make sure the abstract in OpenReview is the most up-to-date, not outdated (e.g., version in registering the paper).
-
-
-**SUB.8** Get rid of latex-related stuff in openreview abstract, e.g., \\citet{}, \\emph{}, \\methodname{}.
-
-
-**SUB.9** Get rid of all comments made by authors on the PDF.
-
-
-**SUB.10** Make sure to submit an 8/9-page version to OpenReview 30 minutes before the deadline.
-
-
-## **arXiv Submission**
-
-**A.1** Check with collaborators/PI what paper category (e.g., cs.CV, cs.LG, cs.CL) is most appropriate for designating as primary and cross-listed on arXiv.
-
-
-**A.2** Make sure the arXiv abstract page is synced with the PDF abstract (which again is subject to many last-minute changes). Ensure that the math symbols, citations, and links are displayed properly on the abstract page. 
-
-
-**A.3** If the paper is published/accepted to a conference, note it in the arXiv abstract page comment section.
-
-
-**A.4** Use Overleaf’s “submit to arXiv” functionality. If it’s the first time you submit to arXiv, ask or check with a collaborator for some help. If really unsure, have collaborators submit the paper on your behalf.
-
-
-**A.5** Note that arXiv’s submission deadline is 2 pm ET for each day. It will appear online, and we’ll get a link at about 9 pm ET.
-
-
-**A.6** **Be aware that the full latex source is publicly visible once the paper is on arXiv**. Remove all unnecessary files, unused figures/PDFs, in Overleaf before submitting (e.g., rebuttal.tex). Delete all LaTeX comments in the main.tex file.
+**SUB.4** Once the paper is accepted, note the venue in the arXiv comments field.
 
 
 ## **Code Release**
 
-**C.1** Make the links in the repo clickable, use proper markdown in README,  
+**CR.1** Include commands in the main readme for the most important code to run.
 
 
-**C.2** Include conference details after acceptance. 
+**CR.2** Include paper title, institutions, authors, arxiv links, license, acknowledgement, and bib citations. Add the conference details after acceptance.
 
 
-**C.3** Include paper title, institutions, authors, arxiv links, license, acknowledgement, and bib citations.  
+**CR.3** Make the links in the repo clickable, use proper markdown in README,  
 
 
-**C.4** Include commands in the main readme for the most important code to run.
-
-
-C.5 Use Claude Code for better code file organization & naming, and repo naming.
-
-
-C.6 Use Claude Code for better readme structure. 
-
-
-**C.7** For most papers we expect to release the code and models under our lab github and huggingface accounts. Contact the PI for details.
+**CR.4** Use a coding agent (e.g., Claude Code, Codex) to improve code file organization & naming, repo naming, and README structure.
 
 
 ## **Dissemination**
 
-This is very important. Increasingly, people read materials other than the paper itself. When your paper goes public (arXiv release / acceptance), prepare the following to help the work reach people. *(Examples to be added.)*
+This is very important. Increasingly, people read materials other than the paper itself. When your paper goes public (arXiv release / acceptance), prepare the following to help the work reach people. The goal is to help good work reach the people who need it. Do not hype it: hyping goes against our general principle (G.1) that writing is for the benefit of readers.
 
-**D.1 GitHub code release.** Release code and models under the lab accounts. See the Code Release section above.
+**D.1** GitHub code release. Release code and models. See the Code Release section above.
 
-**D.2 Twitter/X thread.** Draft a thread in [Typefully](https://typefully.com/). Have it reviewed by your **collaborators** (and the PI) before posting. Use a paper screenshot (e.g., the first page) in the first tweet.
+**D.2** Twitter/X thread. Draft a thread in [Typefully](https://typefully.com/). The first tweet can show a key figure, a demo, or a paper screenshot (e.g., the first page).
 
-**D.3 LinkedIn post.** Post about the work on LinkedIn. If you do not have a LinkedIn account, send it to the PI to repost.
+**D.3** LinkedIn or other social media. Consider also posting about the work on LinkedIn or other social media.
 
-**D.4 Project website or blog.** Make a project website, a blog post, or both. If you only do one, a **blog** is usually the better choice.
+**D.4** Project website or blog. Make a project website, a blog post, or both. If you only do one, a blog is usually the better choice. A blog can also share the story behind the work and your personal experience doing it.
 
-**D.5 Presentation video.** Make a short (~5 min) slides presentation recorded with PowerPoint and upload it to YouTube. This is broadly applicable to most papers. Optionally, a high-quality, ad-style **marketing video** can also be made, depending on the type of project (it suits some kinds of work more than others).
+**D.5** Presentation video. Make a short (~5 min) slides presentation recorded with PowerPoint and upload it to YouTube. This is broadly applicable to most papers. Optionally, also make a short video, ideally showing a real demo of the work. This suits some kinds of work more than others.
 
-**D.6 Talks.** Accept invited talks, and proactively get yourself invited to seminars, reading groups, and other venues to present the work.
+**D.6** Talks. Accept invited talks, and proactively get yourself invited to seminars, reading groups, and other venues to present the work.
 
 
-## **Useful LaTeX commands:**
+## **Useful LaTeX commands**
 
-* Set paragraph indent:   
-  * “\\renewcommand{\\paragraph}\[1\]{\\vspace{1.25mm}”.  
-* Set colors:   
-  * \\definecolor{citecolor}{HTML}{0071BC} % citation links  
-  * \\definecolor{linkcolor}{HTML}{ED1C24} % internal links (refs, TOC, etc.)  
-  * \\usepackage\[pagebackref=false, breaklinks=true, colorlinks,  
-  *             citecolor=citecolor, linkcolor=linkcolor, bookmarks=false\]{hyperref}  
-* URL line breaks:    
-  * \\usepackage{url}  
-  * \\def\\UrlBreaks{\\do\\/\\do-}  
-* Author comments  
-  * E.g. \\newcommand{\\ab}\[1\]{{\\color{orange}\[AB: \#1\]}}
+```latex
+% Finer spacing, which can remove some widow lines
+\usepackage{microtype}
+
+% Method name (\xspace adds the following space automatically)
+\usepackage{xspace}
+\newcommand{\method}{MethodName\xspace}
+
+% Citation and link colors
+\usepackage{xcolor}
+\usepackage[pagebackref=false, breaklinks=true, colorlinks,
+            citecolor=citecolor, linkcolor=linkcolor, bookmarks=false]{hyperref}
+\definecolor{citecolor}{HTML}{0071BC} % citation links
+\definecolor{linkcolor}{HTML}{ED1C24} % internal links (refs, TOC, etc.)
+
+% URL line breaks
+\usepackage{url}
+\def\UrlBreaks{\do\/\do-}
+
+% Paragraph titles: bold, inline, with a small space before
+\renewcommand{\paragraph}[1]{\vspace{1.25mm}\noindent\textbf{#1}}
+
+% Author comments; change \commentstrue to \commentsfalse to hide all of them
+\newif\ifcomments \commentstrue
+\newcommand{\ab}[1]{\ifcomments{\color{orange}[AB: #1]}\fi}
+```
 
 ---
+
 
 ## Acknowledgements
 
@@ -363,9 +357,9 @@ Many points in this guide are inspired by, or directly taken from, the following
 
 ---
 
+
 ## TODO
 
 - **Format**: Each rule uses bold for the core rule, followed by a brief explanation in normal text. Examples use collapsible `<details>` sections.
-- **Split compound rules**: Some rules currently cover multiple points — split them into separate items.
 - **Add more examples**: Add bad/good examples for more rules (collapsible).
 - **Dissemination examples**: Add good examples for the Dissemination section (D.*) — especially a good blog post, a good Twitter/X thread, and a good project website. Once mature, consider splitting Dissemination into its own document.
