@@ -4,7 +4,7 @@ Zhuang Liu Lab @ Princeton University · By [Zhuang Liu](https://liuzhuang13.git
 
 [English Version](README.md)
 
-**相关**: [Figure Guide](https://github.com/zlab-princeton-internal/figure-guide) · [AI Paper Checking](https://github.com/zlab-princeton-internal/ai-paper-checking) · [Peer Review System](https://github.com/zlab-princeton-internal/peer-review) · [Writing Self-Review](https://github.com/zlab-princeton-internal/paper-rating)
+**相关**: [Figure Guide](https://github.com/zlab-princeton-internal/figure-guide)
 
 > 本指南最初是写给我们组内成员的。欢迎其他人参考或改编使用。
 
@@ -251,19 +251,16 @@ Zhuang Liu Lab @ Princeton University · By [Zhuang Liu](https://liuzhuang13.git
 
 ## **LLM 使用**
 
-**LLM.1** **推荐不要让 LLM 或 coding agent（例如 Claude Code、Codex）直接改你的文字。** 让它们给建议，再由你自己判断采纳哪些。
+**LLM.1** **推荐不要让 LLM 或 coding agent（例如 Claude Code、Codex）直接改你的文字。** 让它们给建议，例如"Please propose revision suggestions minimally/only when very necessary"，再由你自己判断采纳哪些。
 
 
 **LLM.2** 投稿前先看清该会议对使用 LLM 的规定。不同会议、甚至同一会议的不同分会规定都不一样，有些要求你说明写论文时怎么用了 LLM。
 
 
-**LLM.3** 用 coding agent 检查整个论文项目。可以考虑使用 [AI Paper Checking](https://github.com/zlab-princeton-internal/ai-paper-checking)：在论文项目文件夹里打开 coding agent（例如 Claude Code、Codex），让它检查论文。它会同时读 .tex 源文件和 PDF，找出语法错误、拼写错误、前后不一致，并逐条对照本指南检查。
+**LLM.3** 用 coding agent 检查整个论文项目。在论文项目文件夹里打开 coding agent（例如 Claude Code、Codex），让它检查论文。它可以同时读 .tex 源文件和 PDF，找出语法错误、拼写错误、前后不一致，并逐条对照本指南检查。
 
 
 **LLM.4** 用不止一个强模型或 agent 检查，并且多跑几次（每次开新的 session）。每次运行往往会发现新问题。
-
-
-**LLM.5** 措辞方面，逐段发给强模型（包括所有 caption 和 appendix），至少使用这个 prompt："Please propose revision suggestions minimally/only when very necessary"。
 
 
 ## **投稿**

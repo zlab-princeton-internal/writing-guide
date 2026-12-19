@@ -4,7 +4,7 @@ Zhuang Liu Lab @ Princeton University · By [Zhuang Liu](https://liuzhuang13.git
 
 [中文版](README_CN.md)
 
-**Related**: [Figure Guide](https://github.com/zlab-princeton-internal/figure-guide) · [AI Paper Checking](https://github.com/zlab-princeton-internal/ai-paper-checking) · [Peer Review System](https://github.com/zlab-princeton-internal/peer-review) · [Writing Self-Review](https://github.com/zlab-princeton-internal/paper-rating)
+**Related**: [Figure Guide](https://github.com/zlab-princeton-internal/figure-guide)
 
 > This guide was originally intended for our group members. Others are welcome to adopt or adapt it.
 
@@ -253,19 +253,16 @@ For anything else you are unsure about regarding formatting, look at [Dataset Bi
 
 ## **LLM Use**
 
-**LLM.1** **I recommend not letting LLMs or coding agents (e.g., Claude Code, Codex) edit your text directly.** Ask for suggestions instead, and use your own judgement on which ones to take.
+**LLM.1** **I recommend not letting LLMs or coding agents (e.g., Claude Code, Codex) edit your text directly.** Ask for suggestions instead, e.g., "Please propose revision suggestions minimally/only when very necessary", and use your own judgement on which ones to take.
 
 
 **LLM.2** Before submitting, check the venue's policy on LLM use. Policies differ across venues and even tracks, and some require you to disclose how LLMs were used in writing the paper.
 
 
-**LLM.3** Use a coding agent to check the whole paper project. Consider using [AI Paper Checking](https://github.com/zlab-princeton-internal/ai-paper-checking): open a coding agent (e.g., Claude Code, Codex) in your paper's project folder and let it check the paper. It reads the .tex source and the PDF together, and catches grammar errors, typos, inconsistencies, and violations of this guide item by item.
+**LLM.3** Use a coding agent to check the whole paper project. Open a coding agent (e.g., Claude Code, Codex) in your paper's project folder and let it check the paper. It can read the .tex source and the PDF together, and catch grammar errors, typos, inconsistencies, and violations of this guide item by item.
 
 
 **LLM.4** Run the check with more than one strong model or agent, and run it more than once (in a new session each time). Each run tends to find new problems.
-
-
-**LLM.5** For wording, send individual paragraphs (including all captions and appendix) to a strong model, using at least this prompt: "Please propose revision suggestions minimally/only when very necessary".
 
 
 ## **Submission**
