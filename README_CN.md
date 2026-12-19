@@ -63,13 +63,13 @@ Zhuang Liu Lab @ Princeton University · By [Zhuang Liu](https://liuzhuang13.git
 **S.8** **Conclusion 必须超越 abstract。** 你可以简要重述关键结果，但 conclusion 必须包含 abstract 中没有的 implications、interpretation 或前瞻性讨论。仅仅复述 abstract 的 conclusion 是浪费空间。考虑使用 "Conclusion and Discussion" 作为 section 标题，这自然引导更深入的思考，也能避免沦为单纯的总结。
 
 
-**S.9** 方法和分析部分可以考虑用简短、具体的标题。"Introduction"、"Related Work"、"Experiments" 这类标准标题没问题。方法和分析部分可以考虑用一个问题，或者一句简短描述你做了什么，代替笼统的标签，例如 [DyT](https://arxiv.org/abs/2503.10622) 里的 "What Do Normalization Layers Do?"，或 [ConvNeXt](https://arxiv.org/abs/2201.03545) 里的 "Modernizing a ConvNet: a Roadmap"。
+**S.9** **每个段落应围绕一个要点，读者应能毫不费力地用一句话总结每个段落。** 做不到就拆分。
 
 
-**S.10** 不要使用 subsubsection，也不要有只包含一个 subsection 的 section。孤零零的 subsection 没有意义：要么去掉 subsection 标题把内容直接合并进 section，要么至少再加一个 subsection。
+**S.10** 方法和分析部分可以考虑用简短、具体的标题。"Introduction"、"Related Work"、"Experiments" 这类标准标题没问题。方法和分析部分可以考虑用一个问题，或者一句简短描述你做了什么，代替笼统的标签，例如 [DyT](https://arxiv.org/abs/2503.10622) 里的 "What Do Normalization Layers Do?"，或 [ConvNeXt](https://arxiv.org/abs/2201.03545) 里的 "Modernizing a ConvNet: a Roadmap"。
 
 
-**S.11** **每个段落应围绕一个要点，读者应能毫不费力地用一句话总结每个段落。** 做不到就拆分。
+**S.11** 不要使用 subsubsection，也不要有只包含一个 subsection 的 section。孤零零的 subsection 没有意义：要么去掉 subsection 标题把内容直接合并进 section，要么至少再加一个 subsection。
 
 
 **S.12** 大多数段落在单栏格式下应为 5-8 行，双栏格式下最多约 14 行（不含引用）。段落少于 3 行则合并到其他段落。
@@ -80,31 +80,31 @@ Zhuang Liu Lab @ Princeton University · By [Zhuang Liu](https://liuzhuang13.git
 **L.1** **只要不丢失意思，能删减或缩短的词和短语都删掉，例如 "xx is a method that does ..." → "xx does ..."，或者 "in order to" → "to"。**
 
 
-**L.2** 长短句混合使用。不要过度使用 "which"、"that"、"and"、"xxing"（如 highlighting、demonstrating）。这种情况下可以另起一句。
+**L.2** **不要用客观上的好词来描述你的贡献，如 novel、critical、great。** 这并不会提升读者对工作的评价。可以使用 new、comprehensive 等词（如果适用）。
 
 
-**L.3** **不要用客观上的好词来描述你的贡献，如 novel、critical、great。** 这并不会提升读者对工作的评价。可以使用 new、comprehensive 等词（如果适用）。
+**L.3** **不能有任何语法/拼写错误/typo，包括 caption。** caption 对读者非常重要，且经常有最后时刻的修改，编辑后请再次检查。用 Grammarly 和 [LLM 使用](#llm-使用)一节里的方法检查。
 
 
-**L.4** 不要在没有引用的情况下声称什么是 "commonly assumed" 或 "widely believed"。没有引用，读者就无从核实这个假设是否真的存在。要么给出确立该假设的引用，要么改写以避免该说法。
+**L.4** 长短句混合使用。不要过度使用 "which"、"that"、"and"、"xxing"（如 highlighting、demonstrating）。这种情况下可以另起一句。
 
 
-**L.5** 避免 AI 味重的套话词汇，例如 delve、underscore。改用平实、具体的词。
+**L.5** 不要在没有引用的情况下声称什么是 "commonly assumed" 或 "widely believed"。没有引用，读者就无从核实这个假设是否真的存在。要么给出确立该假设的引用，要么改写以避免该说法。
 
 
-**L.6** 每个 section 内使用统一的一般现在时。Related work 部分可以选择用过去时（但一般现在时也可以）。
+**L.6** 避免 AI 味重的套话词汇，例如 delve、underscore。改用平实、具体的词。
 
 
-**L.7** 不要使用缩写形式（isn't => is not, don't => do not）。
+**L.7** 每个 section 内使用统一的一般现在时。Related work 部分可以选择用过去时（但一般现在时也可以）。
 
 
-**L.8** 缩写第一次出现时必须写全称。不要假设读者知道它是什么，除非它带有对某篇特定前作的引用。
+**L.8** 不要使用缩写形式（isn't => is not, don't => do not）。
 
 
-**L.9** 正确使用 "i.e."（也就是说）和 "e.g."（例如），不要混用。两个字母后面都要加句点，后面再跟一个逗号，例如 "e.g., ImageNet"。
+**L.9** 缩写第一次出现时必须写全称。不要假设读者知道它是什么，除非它带有对某篇特定前作的引用。
 
 
-**L.10** **不能有任何语法/拼写错误/typo，包括 caption。** caption 对读者非常重要，且经常有最后时刻的修改，编辑后请再次检查。用 Grammarly 和 [LLM 使用](#llm-使用)一节里的方法检查。
+**L.10** 正确使用 "i.e."（也就是说）和 "e.g."（例如），不要混用。两个字母后面都要加句点，后面再跟一个逗号，例如 "e.g., ImageNet"。
 
 
 ## **格式**
@@ -138,16 +138,16 @@ Zhuang Liu Lab @ Princeton University · By [Zhuang Liu](https://liuzhuang13.git
 
 这些等内容定稿后再处理，因为之前的改动可能会让排版变动。
 
-**LA.1** 写作过程中，不要为了页数限制压缩内容。页数问题留到最后 24 小时再处理。在那之前，让论文保持不拥挤、读起来轻松。
+**LA.1** **不要有 widow line 或 widow paragraph。** Widow line 指段落最后一行只有 1-3 个词，把段落稍微压短就能去掉。Widow paragraph 指段落最后一行单独跑到下一页或下一栏，改写一下把它拉回来，或者把更多文字推过去。`\usepackage{microtype}` 会有帮助。
 
 
-**LA.2** 确保每个图/表放在最容易阅读的位置，考虑描述它的文字位置，通常紧接在对应实验设置的文字下方。
+**LA.2** 写作过程中，不要为了页数限制压缩内容。页数问题留到最后 24 小时再处理。在那之前，让论文保持不拥挤、读起来轻松。
 
 
-**LA.3** LaTeX 自动排版之后，检查段落周围的间距。在页面末尾，或者图和 caption 附近，自动排版可能留下一大块空白，也可能挤得太紧。需要手动调整，例如挪动图的位置或调整 `\vspace`，但不要违反会议的格式规定。
+**LA.3** 确保每个图/表放在最容易阅读的位置，考虑描述它的文字位置，通常紧接在对应实验设置的文字下方。
 
 
-**LA.4** **不要有 widow line 或 widow paragraph。** Widow line 指段落最后一行只有 1-3 个词，把段落稍微压短就能去掉。Widow paragraph 指段落最后一行单独跑到下一页或下一栏，改写一下把它拉回来，或者把更多文字推过去。`\usepackage{microtype}` 会有帮助。
+**LA.4** LaTeX 自动排版之后，检查段落周围的间距。在页面末尾，或者图和 caption 附近，自动排版可能留下一大块空白，也可能挤得太紧。需要手动调整，例如挪动图的位置或调整 `\vspace`，但不要违反会议的格式规定。
 
 
 ## **图表**
@@ -211,19 +211,19 @@ Zhuang Liu Lab @ Princeton University · By [Zhuang Liu](https://liuzhuang13.git
 **AP.1** **对 appendix 采用与正文相同的写作和排版标准。** 本指南中的所有规则（排版、图表、格式、段落结构）同样适用。
 
 
-**AP.2** 检查正文里提到的附录内容（例如 "see Appendix B"）确实存在，并且正文里改过的数字和名称，附录里也跟着改了。
+**AP.2** **不要出现一页只有一个小图或小表、其余大片空白的情况。** 附录里图表多、文字少，LaTeX 自动排版很容易排出这种页面。要么让图表填满整页，要么手动调整排版（例如合并图表、加文字或调整大小）。
 
 
-**AP.3** 每个 section/subsection 都要有文字说明，不能只有一个表格或图。
+**AP.3** 考虑在 section 边界使用 `\newpage` 来隔离排版影响。图表密集的 appendix 中移动一个图经常导致后续页面连锁排版问题。`\newpage` 可以防止这种连锁，但如果会导致前一页超过一半是空白，就不要用。
 
 
-**AP.4** Appendix 的段落不能全是 1–3 行。将相关内容合并为实质性段落。可以比正文短一些，但仍应是真正的段落。
+**AP.4** 检查正文里提到的附录内容（例如 "see Appendix B"）确实存在，并且正文里改过的数字和名称，附录里也跟着改了。
 
 
-**AP.5** **不要出现一页只有一个小图或小表、其余大片空白的情况。** 附录里图表多、文字少，LaTeX 自动排版很容易排出这种页面。要么让图表填满整页，要么手动调整排版（例如合并图表、加文字或调整大小）。
+**AP.5** 每个 section/subsection 都要有文字说明，不能只有一个表格或图。
 
 
-**AP.6** 考虑在 section 边界使用 `\newpage` 来隔离排版影响。图表密集的 appendix 中移动一个图经常导致后续页面连锁排版问题。`\newpage` 可以防止这种连锁，但如果会导致前一页超过一半是空白，就不要用。
+**AP.6** Appendix 的段落不能全是 1–3 行。将相关内容合并为实质性段落。可以比正文短一些，但仍应是真正的段落。
 
 
 **AP.7** 如果 appendix 较长（>5 页），在开头添加目录。使用 `\minitoc` 或手动列表配合 `\hyperref` 链接到各 appendix section。

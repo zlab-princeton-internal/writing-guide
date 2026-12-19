@@ -65,13 +65,13 @@ These are the high-level principles of writing. The sections below give more spe
 **S.8** **The conclusion must go beyond the abstract.** You can briefly restate the key results, but the conclusion must add implications, interpretation, or forward-looking discussion that the abstract does not contain. A conclusion that merely paraphrases the abstract wastes space and reads as filler. Consider using "Conclusion and Discussion" as the section title. This naturally invites deeper reflection and avoids the trap of a pure summary.
 
 
-**S.9** Consider short, specific titles for method and analysis sections. Standard titles like "Introduction," "Related Work," and "Experiments" are fine. For method and analysis sections, consider a question or a short description of what you do instead of a generic label, e.g., "What Do Normalization Layers Do?" in [DyT](https://arxiv.org/abs/2503.10622) or "Modernizing a ConvNet: a Roadmap" in [ConvNeXt](https://arxiv.org/abs/2201.03545).
+**S.9** **Each paragraph should be about a single point, and a reader should be able to summarize each paragraph in one short sentence effortlessly.** If not, split it.
 
 
-**S.10** Do not use subsubsections, and do not have a section that contains only one subsection. A lone subsection is pointless: either remove the subsection heading and merge the content into the section directly, or add at least one more subsection.
+**S.10** Consider short, specific titles for method and analysis sections. Standard titles like "Introduction," "Related Work," and "Experiments" are fine. For method and analysis sections, consider a question or a short description of what you do instead of a generic label, e.g., "What Do Normalization Layers Do?" in [DyT](https://arxiv.org/abs/2503.10622) or "Modernizing a ConvNet: a Roadmap" in [ConvNeXt](https://arxiv.org/abs/2201.03545).
 
 
-**S.11** **Each paragraph should be about a single point, and a reader should be able to summarize each paragraph in one short sentence effortlessly.** If not, split it.
+**S.11** Do not use subsubsections, and do not have a section that contains only one subsection. A lone subsection is pointless: either remove the subsection heading and merge the content into the section directly, or add at least one more subsection.
 
 
 **S.12** Most of your paragraphs should be 5-8 lines long in single-column format, or at most about 14 lines in double-column format (excluding citations). If a paragraph is less than 3 lines, merge it with the other paragraph.
@@ -82,31 +82,31 @@ These are the high-level principles of writing. The sections below give more spe
 **L.1** **Cut/shorten a word or phrase without losing any meaning, whenever you can, e.g., "xx is a method that does ..." → "xx does ...", or "in order to" → "to".**
 
 
-**L.2** Use a mix of long and short sentences. Do not overuse "which", "that", "and", "xxing (e.g., highlighting, demonstrating). You can start a new sentence in such cases.
+**L.2** **Do not use objectively good words to describe your contribution, e.g., novel, critical, great.** This does not boost the readers' perception of the work. You can use words like new, comprehensive, if applicable.
 
 
-**L.3** **Do not use objectively good words to describe your contribution, e.g., novel, critical, great.** This does not boost the readers' perception of the work. You can use words like new, comprehensive, if applicable.
+**L.3** **No grammar/spelling error/typo, including captions.** Captions are super important to readers and are subject to many last-minute edits; please don’t forget to check again after editing. Use Grammarly and the checks in [LLM Use](#llm-use) to catch them.
 
 
-**L.4** Do not make claims about what is "commonly assumed" or "widely believed" without a citation. Without a citation, readers have no way to check whether the assumption is real. Either cite a source that establishes the assumption, or rephrase to avoid the claim.
+**L.4** Use a mix of long and short sentences. Do not overuse "which", "that", "and", "xxing (e.g., highlighting, demonstrating). You can start a new sentence in such cases.
 
 
-**L.5** Avoid clichéd, AI-sounding words, e.g., delve, underscore. Use plain and specific words instead.
+**L.5** Do not make claims about what is "commonly assumed" or "widely believed" without a citation. Without a citation, readers have no way to check whether the assumption is real. Either cite a source that establishes the assumption, or rephrase to avoid the claim.
 
 
-**L.6** Use a consistent simple present tense in each section, except maybe for related work, you may choose to use the past tense (but simple present still works).
+**L.6** Avoid clichéd, AI-sounding words, e.g., delve, underscore. Use plain and specific words instead.
 
 
-**L.7** Do not use contraction (isn't =\> is not, don't =\> do not)
+**L.7** Use a consistent simple present tense in each section, except maybe for related work, you may choose to use the past tense (but simple present still works).
 
 
-**L.8** When an abbreviation appears for the first time, you need to say the full name. Do not assume readers know what it is. Unless it is a one with a citation to a specific previous work.
+**L.8** Do not use contraction (isn't =\> is not, don't =\> do not)
 
 
-**L.9** Use "i.e." (that is) and "e.g." (for example) correctly, and do not mix them up. Write them with periods and follow them with a comma, e.g., "e.g., ImageNet".
+**L.9** When an abbreviation appears for the first time, you need to say the full name. Do not assume readers know what it is. Unless it is a one with a citation to a specific previous work.
 
 
-**L.10** **No grammar/spelling error/typo, including captions.** Captions are super important to readers and are subject to many last-minute edits; please don’t forget to check again after editing. Use Grammarly and the checks in [LLM Use](#llm-use) to catch them.
+**L.10** Use "i.e." (that is) and "e.g." (for example) correctly, and do not mix them up. Write them with periods and follow them with a comma, e.g., "e.g., ImageNet".
 
 
 ## **Formatting**
@@ -140,16 +140,16 @@ These are the high-level principles of writing. The sections below give more spe
 
 Handle these last, once the content is final, since earlier edits can shift the layout.
 
-**LA.1** While drafting, do not squeeze content to fit the page limit. Deal with the limit only in the last 24 hours. Until then, keep the paper uncrowded and easy to read.
+**LA.1** **No widow lines or widow paragraphs.** A widow line is the last line of a paragraph that holds only 1-3 words; shrink the paragraph slightly to remove it. A widow paragraph is one whose last line spills alone onto the next page or column; rewrite to pull it back or push more text forward. `\usepackage{microtype}` can help.
 
 
-**LA.2** Make sure each figure/table is at the most easily readable place, considering the position of the text describing it, usually right below the text for the corresponding experiment settings.
+**LA.2** While drafting, do not squeeze content to fit the page limit. Deal with the limit only in the last 24 hours. Until then, keep the paper uncrowded and easy to read.
 
 
-**LA.3** Check the spacing around paragraphs after LaTeX's automatic layout. Near the end of a page, or around figures and captions, it can leave a large gap or squeeze things too tightly. Fix these manually, e.g., by moving the figure or adjusting `\vspace`, as long as it does not violate the venue's formatting policy.
+**LA.3** Make sure each figure/table is at the most easily readable place, considering the position of the text describing it, usually right below the text for the corresponding experiment settings.
 
 
-**LA.4** **No widow lines or widow paragraphs.** A widow line is the last line of a paragraph that holds only 1-3 words; shrink the paragraph slightly to remove it. A widow paragraph is one whose last line spills alone onto the next page or column; rewrite to pull it back or push more text forward. `\usepackage{microtype}` can help.
+**LA.4** Check the spacing around paragraphs after LaTeX's automatic layout. Near the end of a page, or around figures and captions, it can leave a large gap or squeeze things too tightly. Fix these manually, e.g., by moving the figure or adjusting `\vspace`, as long as it does not violate the venue's formatting policy.
 
 
 ## **Figures**
@@ -213,19 +213,19 @@ For anything else you are unsure about regarding formatting, look at [Dataset Bi
 **AP.1** **Apply the same writing and layout standards to the appendix as to the main body.** All rules in this guide (layout, figures, formatting, paragraph structure) apply equally.
 
 
-**AP.2** Check that everything the main text refers to in the appendix (e.g., "see Appendix B") actually exists, and that numbers and names updated in the main text are also updated in the appendix.
+**AP.2** **Do not have a page with a single small figure or table and large whitespace.** This happens easily in the appendix, which has many figures and tables but little text, so LaTeX's automatic placement often leaves such pages. Either make the figures and tables fill the page, or adjust the layout manually (e.g., combine figures, add text, or resize).
 
 
-**AP.3** Every section/subsection should have some text describing it, not just a table or plot.
+**AP.3** Consider using `\newpage` at section boundaries to isolate layout impact. Moving one figure in a figure-heavy appendix often cascades into layout problems on subsequent pages. `\newpage` at section breaks prevents this, but do not use it if it would leave the previous page more than half empty.
 
 
-**AP.4** Appendix paragraphs should not all be 1–3 lines. Merge related points into substantive paragraphs. They can be shorter than main body paragraphs, but should still be real paragraphs.
+**AP.4** Check that everything the main text refers to in the appendix (e.g., "see Appendix B") actually exists, and that numbers and names updated in the main text are also updated in the appendix.
 
 
-**AP.5** **Do not have a page with a single small figure or table and large whitespace.** This happens easily in the appendix, which has many figures and tables but little text, so LaTeX's automatic placement often leaves such pages. Either make the figures and tables fill the page, or adjust the layout manually (e.g., combine figures, add text, or resize).
+**AP.5** Every section/subsection should have some text describing it, not just a table or plot.
 
 
-**AP.6** Consider using `\newpage` at section boundaries to isolate layout impact. Moving one figure in a figure-heavy appendix often cascades into layout problems on subsequent pages. `\newpage` at section breaks prevents this, but do not use it if it would leave the previous page more than half empty.
+**AP.6** Appendix paragraphs should not all be 1–3 lines. Merge related points into substantive paragraphs. They can be shorter than main body paragraphs, but should still be real paragraphs.
 
 
 **AP.7** If the appendix is long (>5 pages), add a table of contents at the beginning. Use `\minitoc` or a manual list with `\hyperref` links to each appendix section.
