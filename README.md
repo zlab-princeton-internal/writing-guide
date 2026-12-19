@@ -29,6 +29,9 @@
 **G.4 Do not overclaim.** We are happy with “smaller” contributions but not with exaggerated claims. When not sure, lean on the rigorous side. This sometimes means adding appropriate conditions to your conclusions.
 
 
+**G.5 Tell a story with a conflict.** A good paper reads like a story, and every good story needs a conflict. In the motivation part (abstract and introduction), build up a real tension the reader cannot ignore: an existing approach that falls short in an important way, two goals that seem impossible to satisfy at once, or a widely held belief that the evidence contradicts. Make the reader feel there is no easy way around it and something has to give. Then present your work as the resolution. See [ConvNeXt](https://arxiv.org/abs/2201.03545), [DyT](https://arxiv.org/abs/2503.10622), and [Rethinking Pruning](https://arxiv.org/abs/1810.05270) for examples.
+
+
 ## **Structure & Flow (paragraphs, sections, narrative)**
 
 **S.1** **Place related work before the conclusion by default**, not right after the introduction. In most cases this works better — it preserves the motivation flow from introduction directly into the method, without breaking the narrative. Only put related work after the introduction if you genuinely need it to set up background that the reader cannot follow without; usually that background can fit into the introduction itself. See [ConvNeXt](https://arxiv.org/abs/2201.03545) for an example with related work at the end.

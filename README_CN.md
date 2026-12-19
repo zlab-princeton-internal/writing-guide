@@ -29,6 +29,9 @@
 **G.4 不要 overclaim。** 我们接受"较小"的贡献，但不接受夸大的 claims。不确定时，倾向严谨。这有时意味着需要给结论加上适当的限定条件。
 
 
+**G.5 讲一个有矛盾的故事。** 好的论文像一个故事，而好故事都需要矛盾冲突。在 motivation 部分（abstract 和 introduction），先把一个读者无法回避的矛盾建立起来：现有方法在关键地方不够用，两个目标看起来无法同时满足，或者一个普遍的认识和证据对不上。让读者感到这个矛盾绕不过去，必须有一方让步。然后再告诉读者你的解决方案是什么。例子参考 [ConvNeXt](https://arxiv.org/abs/2201.03545)、[DyT](https://arxiv.org/abs/2503.10622) 和 [Rethinking Pruning](https://arxiv.org/abs/1810.05270)。
+
+
 ## **结构与行文（段落、章节、叙事）**
 
 **S.1** **默认把 related work 放在 conclusion 之前**，而不是 introduction 后面。大多数情况下这样更好——可以保留从 introduction 到 method 的 motivation flow，不打断叙事。只有当你确实需要 related work 来交代读者必须先了解的背景时，才把它放在 introduction 之后；通常这些背景可以放进 introduction 里。例子参考 [ConvNeXt](https://arxiv.org/abs/2201.03545)，related work 放在了论文末尾。
