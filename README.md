@@ -142,7 +142,7 @@ Handle these last, once the content is final, since earlier edits can shift the 
 **LA.2** Make sure each figure/table is at the most easily readable place, considering the position of the text describing it, usually right below the text for the corresponding experiment settings.
 
 
-**LA.3** Check the spacing around paragraphs after LaTeX's automatic layout. Near the end of a page, or around figures and captions, it can leave a large gap or squeeze things too tightly. Fix these manually, e.g., by moving the figure or adjusting `\vspace`.
+**LA.3** Check the spacing around paragraphs after LaTeX's automatic layout. Near the end of a page, or around figures and captions, it can leave a large gap or squeeze things too tightly. Fix these manually, e.g., by moving the figure or adjusting `\vspace`, as long as it does not violate the venue's formatting policy.
 
 
 **LA.4** **No widow lines or widow paragraphs.** A widow line is the last line of a paragraph that holds only 1-3 words; shrink the paragraph slightly to remove it. A widow paragraph is one whose last line spills alone onto the next page or column; rewrite to pull it back or push more text forward. `\usepackage{microtype}` can help.

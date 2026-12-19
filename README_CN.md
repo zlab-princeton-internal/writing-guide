@@ -140,7 +140,7 @@ Zhuang Liu Lab @ Princeton University · By [Zhuang Liu](https://liuzhuang13.git
 **LA.2** 确保每个图/表放在最容易阅读的位置，考虑描述它的文字位置，通常紧接在对应实验设置的文字下方。
 
 
-**LA.3** LaTeX 自动排版之后，检查段落周围的间距。在页面末尾，或者图和 caption 附近，自动排版可能留下一大块空白，也可能挤得太紧。需要手动调整，例如挪动图的位置或调整 `\vspace`。
+**LA.3** LaTeX 自动排版之后，检查段落周围的间距。在页面末尾，或者图和 caption 附近，自动排版可能留下一大块空白，也可能挤得太紧。需要手动调整，例如挪动图的位置或调整 `\vspace`，但不要违反会议的格式规定。
 
 
 **LA.4** **不要有 widow line 或 widow paragraph。** Widow line 指段落最后一行只有 1-3 个词，把段落稍微压短就能去掉。Widow paragraph 指段落最后一行单独跑到下一页或下一栏，改写一下把它拉回来，或者把更多文字推过去。`\usepackage{microtype}` 会有帮助。
