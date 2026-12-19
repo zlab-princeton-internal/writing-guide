@@ -12,6 +12,8 @@ Good writing boosts the paper's contributions to the scientific community by mak
 
 This guide was written for humans to read. Writing is itself a way of thinking: deciding what to say and how to say it trains critical thinking and the ability to communicate clearly. I hope the guide helps you become more detail-oriented, appreciate the writing process, and build your own judgment. AI cannot replace human growth in the writing process.
 
+You are welcome to break any rules here; trust your own judgment.
+
 It helps to read through this guide before you start writing, so we can get it right the first time. In our experience, even with a full draft ready, applying it fully often takes at least 5 days of full-time work, so start early.
 
 ## **General Principles**
@@ -39,7 +41,7 @@ These are the high-level principles of writing. The sections below give more spe
 
 ## **Structure**
 
-**S.1** Keep the abstract within 15-17 lines (in single column format). [This paper](https://arxiv.org/pdf/2403.08632) only has 10 lines. 
+**S.1** Keep the abstract under 18 lines (in single column format); shorter is often better. [This paper](https://arxiv.org/pdf/2403.08632) only has 10 lines. 
 
 
 **S.2** **Do not put method-level details in the introduction.** The intro should convey the high-level problem, motivation, and contributions. Specifics like which data version you use, which tool you apply, or which hyperparameters you choose belong in the method section. If a reader needs context you haven't introduced yet to understand a phrase in your intro, move it later.

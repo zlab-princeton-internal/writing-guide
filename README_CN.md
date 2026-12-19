@@ -12,6 +12,8 @@ Zhuang Liu Lab @ Princeton University · By [Zhuang Liu](https://liuzhuang13.git
 
 这份 guide 是写给人读的。写作本身就是一种思考：决定说什么、怎么说，锻炼的是批判性思维和清晰表达的能力。希望这份 guide 能帮你更注重细节、更享受写作的过程，并培养自己的判断力。AI 无法替代人在写作过程中的成长。
 
+这里的任何一条规则你都可以打破，相信你自己的判断。
+
 建议在开始写作前通读本指南，争取一次做对。根据我们的经验，即使已有完整初稿，把本指南完整落实下来往往也要至少 5 天的全职工作量，所以尽早开始。
 
 ## **总体原则**
@@ -37,7 +39,7 @@ Zhuang Liu Lab @ Princeton University · By [Zhuang Liu](https://liuzhuang13.git
 
 ## **结构**
 
-**S.1** Abstract 控制在 15-17 行以内（单栏格式）。[这篇论文](https://arxiv.org/pdf/2403.08632) 只有 10 行。
+**S.1** Abstract 控制在 18 行以内（单栏格式），越短往往越好。[这篇论文](https://arxiv.org/pdf/2403.08632) 只有 10 行。
 
 
 **S.2** **不要在 introduction 中放方法层面的细节。** Introduction 应传达高层次的问题、动机和贡献。具体使用哪个数据版本、哪个工具、哪些超参数，属于方法部分。如果读者需要你尚未介绍的背景才能理解 intro 中的某个表述，就把它移到后面。
