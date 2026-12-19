@@ -129,7 +129,7 @@ These are the high-level principles of writing. The sections below give more spe
 **F.6** Use the right precision for results. In almost all cases, 81.23% is not necessary; just do 81.2%.
 
 
-**F.7** Either use numbers in a math environment ($82.8$) or not (82.8), but consistently. You may use one style in tables and the other in the main text, as long as each is consistent throughout.
+**F.7** Either use numbers in a math environment (`$82.8$`) or not (`82.8`), but consistently. You may use one style in tables and the other in the main text, as long as each is consistent throughout.
 
 
 ## **Layout**
@@ -286,7 +286,7 @@ For anything else you are unsure about regarding formatting, look at [Dataset Bi
 **CR.2** Include paper title, institutions, authors, arxiv links, license, acknowledgement, and bib citations. Add the conference details after acceptance.
 
 
-**CR.3** Make the links in the repo clickable, use proper markdown in README,  
+**CR.3** Make the links in the paper (e.g., to the code repo or project page) clickable, and use proper markdown in the README.
 
 
 **CR.4** Use a coding agent (e.g., Claude Code, Codex) to improve code file organization & naming, repo naming, and README structure.

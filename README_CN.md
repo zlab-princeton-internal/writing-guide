@@ -127,7 +127,7 @@ Zhuang Liu Lab @ Princeton University · By [Zhuang Liu](https://liuzhuang13.git
 **F.6** 使用合适的精度。绝大多数情况下，81.23% 是不必要的，写 81.2% 即可。
 
 
-**F.7** 数字要么放在数学环境中（$82.8$），要么不放（82.8），但要保持一致。表格里和正文里可以各用一种，只要各自全文一致。
+**F.7** 数字要么放在数学环境中（`$82.8$`），要么不放（`82.8`），但要保持一致。表格里和正文里可以各用一种，只要各自全文一致。
 
 
 ## **排版**
@@ -284,7 +284,7 @@ Zhuang Liu Lab @ Princeton University · By [Zhuang Liu](https://liuzhuang13.git
 **CR.2** 包含论文标题、机构、作者、arXiv 链接、license、致谢和 bib 引用。论文被接收后补上会议信息。
 
 
-**CR.3** 确保 repo 中的链接可点击，README 使用正确的 markdown 格式。
+**CR.3** 论文里的链接（例如指向代码 repo 或项目主页的链接）要能点击，README 要使用规范的 markdown 格式。
 
 
 **CR.4** 用 coding agent（例如 Claude Code、Codex）优化代码文件组织、命名、repo 命名和 README 结构。
