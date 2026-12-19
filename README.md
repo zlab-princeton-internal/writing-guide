@@ -41,40 +41,40 @@ These are the high-level principles of writing. The sections below give more spe
 
 ## **Structure**
 
-**S.1** Keep the abstract under 18 lines (in single column format); shorter is often better. [This paper](https://arxiv.org/pdf/2403.08632) only has 10 lines. 
+**S.1** **Each paragraph should be about a single point, and a reader should be able to summarize each paragraph in one short sentence effortlessly.** If not, split it.
 
 
-**S.2** **Do not put method-level details in the introduction.** The intro should convey the high-level problem, motivation, and contributions. Specifics like which data version you use, which tool you apply, or which hyperparameters you choose belong in the method section. If a reader needs context you haven't introduced yet to understand a phrase in your intro, move it later.
+**S.2** Most of your paragraphs should be 5-8 lines long in single-column format, or at most about 14 lines in double-column format (excluding citations). If a paragraph is less than 3 lines, merge it with the other paragraph.
 
 
-**S.3** Make sure the section/subsection length for the core contribution part (e.g., method, benchmark creation process, or empirical analysis, depending on what your claimed contribution is) has appropriate length and detailed enough. After all, it is your core contributions, unless you would like to emphasize that you did not do much (simplicity).
+**S.3** Keep the abstract under 18 lines (in single column format); shorter is often better. [This paper](https://arxiv.org/pdf/2403.08632) only has 10 lines. 
 
 
-**S.4** Show failure cases, especially for VLM, VQA, and generation work. Put them in the appendix (or main body if space allows). Failure cases help readers see what the method actually does and where it breaks, which makes the contribution more useful to them.
+**S.4** **Do not put method-level details in the introduction.** The intro should convey the high-level problem, motivation, and contributions. Specifics like which data version you use, which tool you apply, or which hyperparameters you choose belong in the method section. If a reader needs context you haven't introduced yet to understand a phrase in your intro, move it later.
 
 
-**S.5** Explicitly discuss the limitations of your work.
+**S.5** Make sure the section/subsection length for the core contribution part (e.g., method, benchmark creation process, or empirical analysis, depending on what your claimed contribution is) has appropriate length and detailed enough. After all, it is your core contributions, unless you would like to emphasize that you did not do much (simplicity).
 
 
-**S.6** I recommend placing related work before the conclusion by default, rather than right after the introduction. In most cases this preserves the motivation flow from the introduction directly into the method, without breaking the narrative. Put related work after the introduction only if the reader genuinely needs that background first; usually it can fit into the introduction itself. See [ConvNeXt](https://arxiv.org/abs/2201.03545) for an example with related work at the end.
+**S.6** Show failure cases, especially for VLM, VQA, and generation work. Put them in the appendix (or main body if space allows). Failure cases help readers see what the method actually does and where it breaks, which makes the contribution more useful to them.
 
 
-**S.7** Keep related work short: usually 2-3 solid paragraphs (6-8 lines excluding citations), 4 at most. Start each topic with `\paragraph{}`, not a subsection.
+**S.7** Explicitly discuss the limitations of your work.
 
 
-**S.8** **The conclusion must go beyond the abstract.** You can briefly restate the key results, but the conclusion must add implications, interpretation, or forward-looking discussion that the abstract does not contain. A conclusion that merely paraphrases the abstract wastes space and reads as filler. Consider using "Conclusion and Discussion" as the section title. This naturally invites deeper reflection and avoids the trap of a pure summary.
+**S.8** I recommend placing related work before the conclusion by default, rather than right after the introduction. In most cases this preserves the motivation flow from the introduction directly into the method, without breaking the narrative. Put related work after the introduction only if the reader genuinely needs that background first; usually it can fit into the introduction itself. See [ConvNeXt](https://arxiv.org/abs/2201.03545) for an example with related work at the end.
 
 
-**S.9** **Each paragraph should be about a single point, and a reader should be able to summarize each paragraph in one short sentence effortlessly.** If not, split it.
+**S.9** Keep related work short: usually 2-3 solid paragraphs (6-8 lines excluding citations), 4 at most. Start each topic with `\paragraph{}`, not a subsection.
 
 
-**S.10** Consider short, specific titles for method and analysis sections. Standard titles like "Introduction," "Related Work," and "Experiments" are fine. For method and analysis sections, consider a question or a short description of what you do instead of a generic label, e.g., "What Do Normalization Layers Do?" in [DyT](https://arxiv.org/abs/2503.10622) or "Modernizing a ConvNet: a Roadmap" in [ConvNeXt](https://arxiv.org/abs/2201.03545).
+**S.10** **The conclusion must go beyond the abstract.** You can briefly restate the key results, but the conclusion must add implications, interpretation, or forward-looking discussion that the abstract does not contain. A conclusion that merely paraphrases the abstract wastes space and reads as filler. Consider using "Conclusion and Discussion" as the section title. This naturally invites deeper reflection and avoids the trap of a pure summary.
 
 
-**S.11** Do not use subsubsections, and do not have a section that contains only one subsection. A lone subsection is pointless: either remove the subsection heading and merge the content into the section directly, or add at least one more subsection.
+**S.11** Consider short, specific titles for method and analysis sections. Standard titles like "Introduction," "Related Work," and "Experiments" are fine. For method and analysis sections, consider a question or a short description of what you do instead of a generic label, e.g., "What Do Normalization Layers Do?" in [DyT](https://arxiv.org/abs/2503.10622) or "Modernizing a ConvNet: a Roadmap" in [ConvNeXt](https://arxiv.org/abs/2201.03545).
 
 
-**S.12** Most of your paragraphs should be 5-8 lines long in single-column format, or at most about 14 lines in double-column format (excluding citations). If a paragraph is less than 3 lines, merge it with the other paragraph.
+**S.12** Do not use subsubsections, and do not have a section that contains only one subsection. A lone subsection is pointless: either remove the subsection heading and merge the content into the section directly, or add at least one more subsection.
 
 
 ## **Language**

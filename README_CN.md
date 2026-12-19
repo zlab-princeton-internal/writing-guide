@@ -39,40 +39,40 @@ Zhuang Liu Lab @ Princeton University · By [Zhuang Liu](https://liuzhuang13.git
 
 ## **结构**
 
-**S.1** Abstract 控制在 18 行以内（单栏格式），越短往往越好。[这篇论文](https://arxiv.org/pdf/2403.08632) 只有 10 行。
+**S.1** **每个段落应围绕一个要点，读者应能毫不费力地用一句话总结每个段落。** 做不到就拆分。
 
 
-**S.2** **不要在 introduction 中放方法层面的细节。** Introduction 应传达高层次的问题、动机和贡献。具体使用哪个数据版本、哪个工具、哪些超参数，属于方法部分。如果读者需要你尚未介绍的背景才能理解 intro 中的某个表述，就把它移到后面。
+**S.2** 大多数段落在单栏格式下应为 5-8 行，双栏格式下最多约 14 行（不含引用）。段落少于 3 行则合并到其他段落。
 
 
-**S.3** 确保核心贡献部分（如方法、benchmark 构建过程或实验分析，取决于你声称的贡献是什么）的 section/subsection 有足够的篇幅和细节。毕竟这是你的核心贡献，除非你想强调你没做太多（简洁性）。
+**S.3** Abstract 控制在 18 行以内（单栏格式），越短往往越好。[这篇论文](https://arxiv.org/pdf/2403.08632) 只有 10 行。
 
 
-**S.4** 多展示 failure cases，尤其是 VLM、VQA、generation 类工作。可以放 appendix，空间够也可以放正文。failure cases 能帮读者看清方法实际做了什么、在哪里会失效，这让你的贡献对读者更有用。
+**S.4** **不要在 introduction 中放方法层面的细节。** Introduction 应传达高层次的问题、动机和贡献。具体使用哪个数据版本、哪个工具、哪些超参数，属于方法部分。如果读者需要你尚未介绍的背景才能理解 intro 中的某个表述，就把它移到后面。
 
 
-**S.5** 明确讨论工作的 limitations。
+**S.5** 确保核心贡献部分（如方法、benchmark 构建过程或实验分析，取决于你声称的贡献是什么）的 section/subsection 有足够的篇幅和细节。毕竟这是你的核心贡献，除非你想强调你没做太多（简洁性）。
 
 
-**S.6** 推荐默认把 related work 放在 conclusion 之前，而不是 introduction 后面。大多数情况下，这样能保留从 introduction 到 method 的 motivation flow，不打断叙事。只有当读者确实需要先了解这些背景时，才把它放在 introduction 之后；通常这些背景可以放进 introduction 里。例子参考 [ConvNeXt](https://arxiv.org/abs/2201.03545)，related work 放在了论文末尾。
+**S.6** 多展示 failure cases，尤其是 VLM、VQA、generation 类工作。可以放 appendix，空间够也可以放正文。failure cases 能帮读者看清方法实际做了什么、在哪里会失效，这让你的贡献对读者更有用。
 
 
-**S.7** related work 不要太长：通常 2-3 个扎实的段落（不含引用 6-8 行），最多 4 段。每个话题用 `\paragraph{}` 开头，不要用 subsection。
+**S.7** 明确讨论工作的 limitations。
 
 
-**S.8** **Conclusion 必须超越 abstract。** 你可以简要重述关键结果，但 conclusion 必须包含 abstract 中没有的 implications、interpretation 或前瞻性讨论。仅仅复述 abstract 的 conclusion 是浪费空间。考虑使用 "Conclusion and Discussion" 作为 section 标题，这自然引导更深入的思考，也能避免沦为单纯的总结。
+**S.8** 推荐默认把 related work 放在 conclusion 之前，而不是 introduction 后面。大多数情况下，这样能保留从 introduction 到 method 的 motivation flow，不打断叙事。只有当读者确实需要先了解这些背景时，才把它放在 introduction 之后；通常这些背景可以放进 introduction 里。例子参考 [ConvNeXt](https://arxiv.org/abs/2201.03545)，related work 放在了论文末尾。
 
 
-**S.9** **每个段落应围绕一个要点，读者应能毫不费力地用一句话总结每个段落。** 做不到就拆分。
+**S.9** related work 不要太长：通常 2-3 个扎实的段落（不含引用 6-8 行），最多 4 段。每个话题用 `\paragraph{}` 开头，不要用 subsection。
 
 
-**S.10** 方法和分析部分可以考虑用简短、具体的标题。"Introduction"、"Related Work"、"Experiments" 这类标准标题没问题。方法和分析部分可以考虑用一个问题，或者一句简短描述你做了什么，代替笼统的标签，例如 [DyT](https://arxiv.org/abs/2503.10622) 里的 "What Do Normalization Layers Do?"，或 [ConvNeXt](https://arxiv.org/abs/2201.03545) 里的 "Modernizing a ConvNet: a Roadmap"。
+**S.10** **Conclusion 必须超越 abstract。** 你可以简要重述关键结果，但 conclusion 必须包含 abstract 中没有的 implications、interpretation 或前瞻性讨论。仅仅复述 abstract 的 conclusion 是浪费空间。考虑使用 "Conclusion and Discussion" 作为 section 标题，这自然引导更深入的思考，也能避免沦为单纯的总结。
 
 
-**S.11** 不要使用 subsubsection，也不要有只包含一个 subsection 的 section。孤零零的 subsection 没有意义：要么去掉 subsection 标题把内容直接合并进 section，要么至少再加一个 subsection。
+**S.11** 方法和分析部分可以考虑用简短、具体的标题。"Introduction"、"Related Work"、"Experiments" 这类标准标题没问题。方法和分析部分可以考虑用一个问题，或者一句简短描述你做了什么，代替笼统的标签，例如 [DyT](https://arxiv.org/abs/2503.10622) 里的 "What Do Normalization Layers Do?"，或 [ConvNeXt](https://arxiv.org/abs/2201.03545) 里的 "Modernizing a ConvNet: a Roadmap"。
 
 
-**S.12** 大多数段落在单栏格式下应为 5-8 行，双栏格式下最多约 14 行（不含引用）。段落少于 3 行则合并到其他段落。
+**S.12** 不要使用 subsubsection，也不要有只包含一个 subsection 的 section。孤零零的 subsection 没有意义：要么去掉 subsection 标题把内容直接合并进 section，要么至少再加一个 subsection。
 
 
 ## **语言**
