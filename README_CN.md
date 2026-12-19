@@ -56,7 +56,7 @@ Zhuang Liu Lab @ Princeton University · By [Zhuang Liu](https://liuzhuang13.git
 **S.7** related work 不要太长：通常 2-3 个扎实的段落（不含引用 6-8 行），最多 4 段。每个话题用 `\paragraph{}` 开头，不要用 subsection。
 
 
-**S.8** **Conclusion 必须超越 abstract。** 你可以简要重述关键结果，但 conclusion 必须包含 abstract 中没有的 implications、interpretation 或前瞻性讨论。仅仅复述 abstract 的 conclusion 是浪费空间。考虑使用 "Conclusion and Discussion" 作为 section 标题，这自然引导更深入的思考。
+**S.8** **Conclusion 必须超越 abstract。** 你可以简要重述关键结果，但 conclusion 必须包含 abstract 中没有的 implications、interpretation 或前瞻性讨论。仅仅复述 abstract 的 conclusion 是浪费空间。考虑使用 "Conclusion and Discussion" 作为 section 标题，这自然引导更深入的思考，也能避免沦为单纯的总结。
 
 
 **S.9** 方法和分析部分可以考虑用简短、具体的标题。"Introduction"、"Related Work"、"Experiments" 这类标准标题没问题。方法和分析部分可以考虑用一个问题，或者一句简短描述你做了什么，代替笼统的标签，例如 [DyT](https://arxiv.org/abs/2503.10622) 里的 "What Do Normalization Layers Do?"，或 [ConvNeXt](https://arxiv.org/abs/2201.03545) 里的 "Modernizing a ConvNet: a Roadmap"。
@@ -82,7 +82,7 @@ Zhuang Liu Lab @ Princeton University · By [Zhuang Liu](https://liuzhuang13.git
 **L.3** **不要用客观上的好词来描述你的贡献，如 novel、critical、great。** 这并不会提升读者对工作的评价。可以使用 new、comprehensive 等词（如果适用）。
 
 
-**L.4** 不要在没有引用的情况下声称什么是 "commonly assumed" 或 "widely believed"。没有引用，读者就无从核实这个假设是否真的存在。要么给出确立该假设的引用，要么改写以避免该说法。例如，不写 "substantially more than commonly assumed"，而写 "a substantial portion of X is recoverable"。
+**L.4** 不要在没有引用的情况下声称什么是 "commonly assumed" 或 "widely believed"。没有引用，读者就无从核实这个假设是否真的存在。要么给出确立该假设的引用，要么改写以避免该说法。
 
 
 **L.5** 避免 AI 味重的套话词汇，例如 delve、underscore。改用平实、具体的词。
@@ -213,7 +213,7 @@ Zhuang Liu Lab @ Princeton University · By [Zhuang Liu](https://liuzhuang13.git
 **AP.3** 每个 section/subsection 都要有文字说明，不能只有一个表格或图。
 
 
-**AP.4** Appendix 的段落不能全是 1-3 行。将相关内容合并为实质性段落。可以比正文短一些，但仍应是真正的段落。
+**AP.4** Appendix 的段落不能全是 1–3 行。将相关内容合并为实质性段落。可以比正文短一些，但仍应是真正的段落。
 
 
 **AP.5** **不要出现一页只有一个小图或小表、其余大片空白的情况。** 附录里图表多、文字少，LaTeX 自动排版很容易排出这种页面。要么让图表填满整页，要么手动调整排版（例如合并图表、加文字或调整大小）。
@@ -239,7 +239,7 @@ Zhuang Liu Lab @ Princeton University · By [Zhuang Liu](https://liuzhuang13.git
 **P.3** 方法名和缩写名使用 LaTeX command，因为后续可能需要修改，例如 `\newcommand{\method}{MethodName\xspace}`（配合 `\usepackage{xspace}`，后面会自动补空格）。
 
 
-**P.4** 从 Overleaf 项目中删掉过时文件（旧图片、没用的 .tex 和 .bib 文件、`paper_v2.tex` 或 `submission_icml.tex` 这类旧版本、rebuttal.tex 等），免得协作者搞混，或者不小心改了旧文件。需要的话先本地备份。
+**P.4** 从 Overleaf 项目中删掉过时文件（旧图片、没用的 `.tex` 和 `.bib` 文件、`paper_v2.tex` 或 `submission_icml.tex` 这类旧版本、`rebuttal.tex` 等），免得协作者搞混，或者不小心改了旧文件。需要的话先本地备份。
 
 
 **P.5** 在浏览器上安装 Grammarly 扩展，并确保它在 Overleaf 上正常检查语法/拼写。
