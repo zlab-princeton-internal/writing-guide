@@ -1,20 +1,16 @@
 # Writing Guide
 
-Zhuang Liu Lab @ Princeton University
-
-*By [Zhuang Liu](https://liuzhuang13.github.io/)*
+Zhuang Liu Lab @ Princeton University · By [Zhuang Liu](https://liuzhuang13.github.io/)
 
 [中文版](README_CN.md)
 
 **Related**: [Figure Guide](https://github.com/zlab-princeton-internal/figure-guide) · [AI Paper Checking](https://github.com/zlab-princeton-internal/ai-paper-checking) · [Peer Review System](https://github.com/zlab-princeton-internal/peer-review) · [Writing Self-Review](https://github.com/zlab-princeton-internal/paper-rating)
 
-> This guide is intended for [Zhuang Liu](https://liuzhuang13.github.io/)'s group members. Others are welcome to adopt or adapt it for their own use.
+> This guide was originally intended for our group members. Others are welcome to adopt or adapt it.
 
-Good writing makes your contributions clear to readers, and it often makes a night-and-day difference in how well the work is understood and used. You have put months of hard work into the project, and it is absolutely worth improving the writing.
+Good writing boosts the paper's contributions to the scientific community by making your message clear to readers. It often makes a night-and-day difference in how well the work is understood and used. You have put months of hard work into the project, and it is absolutely worth improving the writing.
 
-1\. Please read through this guide before you start writing, so we get it right the first time.   
-2\. Even with a full draft ready, in past students’ experience, it can take at least 5 days’ full-time work to apply this guide fully. Please check each item carefully, and start early.  
-3\. If you are new to research (e.g., an intern), have your collaborators review your posts and other public materials before they go out.
+It helps to read through this guide before you start writing, so we can get it right the first time. In our experience, even with a full draft ready, applying it fully often takes at least 5 days of full-time work, so start early.
 
 ## **General Principles**
 
@@ -62,13 +58,13 @@ These are the high-level principles of writing. The sections below give more spe
 **S.7** Keep related work short: usually 2-3 solid paragraphs (6-8 lines excluding citations), 4 at most. Start each topic with `\paragraph{}`, not a subsection.
 
 
-**S.8** **The conclusion must go beyond the abstract.** You can briefly restate the key results, but the conclusion must add implications, interpretation, or forward-looking discussion that the abstract does not contain. A conclusion that merely paraphrases the abstract wastes space and reads as filler. Consider using "Conclusion and Discussion" as the section title — this naturally invites deeper reflection and avoids the trap of a pure summary.
+**S.8** **The conclusion must go beyond the abstract.** You can briefly restate the key results, but the conclusion must add implications, interpretation, or forward-looking discussion that the abstract does not contain. A conclusion that merely paraphrases the abstract wastes space and reads as filler. Consider using "Conclusion and Discussion" as the section title. This naturally invites deeper reflection and avoids the trap of a pure summary.
 
 
 **S.9** Consider short, specific titles for method and analysis sections. Standard titles like "Introduction," "Related Work," and "Experiments" are fine. For method and analysis sections, consider a question or a short description of what you do instead of a generic label, e.g., "What Do Normalization Layers Do?" in [DyT](https://arxiv.org/abs/2503.10622) or "Modernizing a ConvNet: a Roadmap" in [ConvNeXt](https://arxiv.org/abs/2201.03545).
 
 
-**S.10** Do not use subsubsections, and do not have a section that contains only one subsection. A lone subsection is pointless — either remove the subsection heading and merge the content into the section directly, or add at least one more subsection.
+**S.10** Do not use subsubsections, and do not have a section that contains only one subsection. A lone subsection is pointless: either remove the subsection heading and merge the content into the section directly, or add at least one more subsection.
 
 
 **S.11** **Each paragraph should be about a single point, and a reader should be able to summarize each paragraph in one short sentence effortlessly.** If not, split it.
@@ -154,7 +150,7 @@ Handle these last, once the content is final, since earlier edits can shift the 
 
 ## **Figures**
 
-Figures and tables are so important that they deserve their own guide. See the dedicated [Figure & Table Guide](https://github.com/zlab-princeton-internal/figure-guide) — it covers font, format, visual style, layout, plots, and more.
+Figures and tables are so important that they deserve their own guide. See the dedicated [Figure & Table Guide](https://github.com/zlab-princeton-internal/figure-guide). It covers font, format, visual style, layout, plots, and more.
 
 
 ## **Citations**
@@ -183,7 +179,7 @@ Figures and tables are so important that they deserve their own guide. See the d
 * Delete the page/volume info, etc, for all entries.
 * For conferences we should use @inproceedings, and for arXiv use @article, for the bib entry.
 * Check if a paper has a published version. If there is, use it in .bib instead of the arXiv version.
-* Get BibTeX entries from Google Scholar (closest to our format), then modify to match the rules above. Avoid arXiv or Semantic Scholar — their formats are inconsistent.
+* Get BibTeX entries from Google Scholar (closest to our format), then modify to match the rules above. Avoid arXiv or Semantic Scholar, whose formats are inconsistent.
 
 For anything else you are unsure about regarding formatting, look at [Dataset Bias](https://arxiv.org/pdf/2403.08632) and [MAE](https://arxiv.org/abs/2111.06377) to see what it looks like. MAE covers many cases and has many figures and tables.
 
@@ -210,7 +206,7 @@ For anything else you are unsure about regarding formatting, look at [Dataset Bi
 
 ## **Appendix**
 
-**AP.1** **Apply the same writing and layout standards to the appendix as to the main body.** All rules in this guide — layout, figures, formatting, paragraph structure — apply equally.
+**AP.1** **Apply the same writing and layout standards to the appendix as to the main body.** All rules in this guide (layout, figures, formatting, paragraph structure) apply equally.
 
 
 **AP.2** Check that everything the main text refers to in the appendix (e.g., "see Appendix B") actually exists, and that numbers and names updated in the main text are also updated in the appendix.
@@ -225,7 +221,7 @@ For anything else you are unsure about regarding formatting, look at [Dataset Bi
 **AP.5** **Do not have a page with a single small figure or table and large whitespace.** This happens easily in the appendix, which has many figures and tables but little text, so LaTeX's automatic placement often leaves such pages. Either make the figures and tables fill the page, or adjust the layout manually (e.g., combine figures, add text, or resize).
 
 
-**AP.6** Consider using `\newpage` at section boundaries to isolate layout impact. Moving one figure in a figure-heavy appendix often cascades into layout problems on subsequent pages. `\newpage` at section breaks prevents this — but do not use it if it would leave the previous page more than half empty.
+**AP.6** Consider using `\newpage` at section boundaries to isolate layout impact. Moving one figure in a figure-heavy appendix often cascades into layout problems on subsequent pages. `\newpage` at section breaks prevents this, but do not use it if it would leave the previous page more than half empty.
 
 
 **AP.7** If the appendix is long (>5 pages), add a table of contents at the beginning. Use `\minitoc` or a manual list with `\hyperref` links to each appendix section.
@@ -360,6 +356,5 @@ Many points in this guide are inspired by, or directly taken from, the following
 
 ## TODO
 
-- **Format**: Each rule uses bold for the core rule, followed by a brief explanation in normal text. Examples use collapsible `<details>` sections.
 - **Add more examples**: Add bad/good examples for more rules (collapsible).
-- **Dissemination examples**: Add good examples for the Dissemination section (D.*) — especially a good blog post, a good Twitter/X thread, and a good project website. Once mature, consider splitting Dissemination into its own document.
+- **Dissemination examples**: Add good examples for the Dissemination section (D.*), especially a good blog post, a good Twitter/X thread, and a good project website. Once mature, consider splitting Dissemination into its own document.

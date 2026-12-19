@@ -1,20 +1,16 @@
 # Writing Guide
 
-Zhuang Liu Lab @ Princeton University
-
-*By [Zhuang Liu](https://liuzhuang13.github.io/)*
+Zhuang Liu Lab @ Princeton University · By [Zhuang Liu](https://liuzhuang13.github.io/)
 
 [English Version](README.md)
 
 **相关**: [Figure Guide](https://github.com/zlab-princeton-internal/figure-guide) · [AI Paper Checking](https://github.com/zlab-princeton-internal/ai-paper-checking) · [Peer Review System](https://github.com/zlab-princeton-internal/peer-review) · [Writing Self-Review](https://github.com/zlab-princeton-internal/paper-rating)
 
-> 本指南面向 [Zhuang Liu](https://liuzhuang13.github.io/) 组内成员。欢迎其他人参考或改编使用。
+> 本指南最初是写给我们组内成员的。欢迎其他人参考或改编使用。
 
-好的写作能让读者清楚地看到你的贡献，读者对工作的理解和使用程度，常常因此有天壤之别。你已经在项目上投入了数月的心血，花时间提升写作质量是完全值得的。
+好的写作能让论文的贡献更好地传达给学术社区，因为它让读者清楚地看到你要说的东西。读者对工作的理解和使用程度，常常因此有天壤之别。你已经在项目上投入了数月的心血，花时间提升写作质量是完全值得的。
 
-1\. 请在开始写作前通读本指南，争取一次做对。  
-2\. 即使已有完整初稿，根据以往学生经验，把本指南完整落实下来至少需要 5 天的全职工作量。请认真逐条对照，尽早开始。  
-3\. 如果你刚开始做研究（比如 intern），推文等公开材料发出去之前，先请合作者看一遍。
+建议在开始写作前通读本指南，争取一次做对。根据我们的经验，即使已有完整初稿，把本指南完整落实下来往往也要至少 5 天的全职工作量，所以尽早开始。
 
 ## **总体原则**
 
@@ -45,7 +41,7 @@ Zhuang Liu Lab @ Princeton University
 **S.2** **不要在 introduction 中放方法层面的细节。** Introduction 应传达高层次的问题、动机和贡献。具体使用哪个数据版本、哪个工具、哪些超参数，属于方法部分。如果读者需要你尚未介绍的背景才能理解 intro 中的某个表述，就把它移到后面。
 
 
-**S.3** 确保核心贡献部分（如方法、benchmark 构建过程或实验分析，取决于你声称的贡献是什么）的 section/subsection 有足够的篇幅和细节。毕竟这是你的核心贡献——除非你想强调你没做太多（简洁性）。
+**S.3** 确保核心贡献部分（如方法、benchmark 构建过程或实验分析，取决于你声称的贡献是什么）的 section/subsection 有足够的篇幅和细节。毕竟这是你的核心贡献，除非你想强调你没做太多（简洁性）。
 
 
 **S.4** 多展示 failure cases，尤其是 VLM、VQA、generation 类工作。可以放 appendix，空间够也可以放正文。failure cases 能帮读者看清方法实际做了什么、在哪里会失效，这让你的贡献对读者更有用。
@@ -60,13 +56,13 @@ Zhuang Liu Lab @ Princeton University
 **S.7** related work 不要太长：通常 2-3 个扎实的段落（不含引用 6-8 行），最多 4 段。每个话题用 `\paragraph{}` 开头，不要用 subsection。
 
 
-**S.8** **Conclusion 必须超越 abstract。** 你可以简要重述关键结果，但 conclusion 必须包含 abstract 中没有的 implications、interpretation 或前瞻性讨论。仅仅复述 abstract 的 conclusion 是浪费空间。考虑使用 "Conclusion and Discussion" 作为 section 标题——这自然引导更深入的思考。
+**S.8** **Conclusion 必须超越 abstract。** 你可以简要重述关键结果，但 conclusion 必须包含 abstract 中没有的 implications、interpretation 或前瞻性讨论。仅仅复述 abstract 的 conclusion 是浪费空间。考虑使用 "Conclusion and Discussion" 作为 section 标题，这自然引导更深入的思考。
 
 
 **S.9** 方法和分析部分可以考虑用简短、具体的标题。"Introduction"、"Related Work"、"Experiments" 这类标准标题没问题。方法和分析部分可以考虑用一个问题，或者一句简短描述你做了什么，代替笼统的标签，例如 [DyT](https://arxiv.org/abs/2503.10622) 里的 "What Do Normalization Layers Do?"，或 [ConvNeXt](https://arxiv.org/abs/2201.03545) 里的 "Modernizing a ConvNet: a Roadmap"。
 
 
-**S.10** 不要使用 subsubsection，也不要有只包含一个 subsection 的 section。孤零零的 subsection 没有意义——要么去掉 subsection 标题把内容直接合并进 section，要么至少再加一个 subsection。
+**S.10** 不要使用 subsubsection，也不要有只包含一个 subsection 的 section。孤零零的 subsection 没有意义：要么去掉 subsection 标题把内容直接合并进 section，要么至少再加一个 subsection。
 
 
 **S.11** **每个段落应围绕一个要点，读者应能毫不费力地用一句话总结每个段落。** 做不到就拆分。
@@ -98,7 +94,7 @@ Zhuang Liu Lab @ Princeton University
 **L.7** 不要使用缩写形式（isn't => is not, don't => do not）。
 
 
-**L.8** 缩写第一次出现时必须写全称。不要假设读者知道它是什么——除非它带有对某篇特定前作的引用。
+**L.8** 缩写第一次出现时必须写全称。不要假设读者知道它是什么，除非它带有对某篇特定前作的引用。
 
 
 **L.9** 正确使用 "i.e."（也就是说）和 "e.g."（例如），不要混用。两个字母后面都要加句点，后面再跟一个逗号，例如 "e.g., ImageNet"。
@@ -152,7 +148,7 @@ Zhuang Liu Lab @ Princeton University
 
 ## **图表**
 
-图表非常重要，所以单独有一份指南。请参考 [Figure & Table Guide](https://github.com/zlab-princeton-internal/figure-guide)——涵盖字体、格式、视觉风格、排版、plot 等。
+图表非常重要，所以单独有一份指南。请参考 [Figure & Table Guide](https://github.com/zlab-princeton-internal/figure-guide)，涵盖字体、格式、视觉风格、排版、plot 等。
 
 
 ## **引用**
@@ -166,7 +162,7 @@ Zhuang Liu Lab @ Princeton University
 **C.3** 作为参考，我们大多数论文有 60 篇以上的参考文献，主流方向的论文常常有 90 篇以上。引用全面，是为了给前人的工作应有的功劳，也帮读者看清你的贡献在领域里处于什么位置。
 
 
-**C.4** 引用密度要健康——不要太多也不要太少，不要某些地方过密而其他地方过疏。
+**C.4** 引用密度要健康：不要太多也不要太少，不要某些地方过密而其他地方过疏。
 
 
 **C.5** **确保正确使用 \\citet 和 \\citep：**
@@ -181,7 +177,7 @@ Zhuang Liu Lab @ Princeton University
 * 所有条目删除 page/volume 等信息。
 * 会议论文用 @inproceedings，arXiv 用 @article。
 * 检查论文是否有正式发表版本。如果有，在 .bib 中使用发表版本而非 arXiv 版本。
-* 从 Google Scholar 获取 BibTeX entry（最接近我们的格式），再按上面规则修改。避免从 arXiv 或 Semantic Scholar 直接拿——它们的格式不统一。
+* 从 Google Scholar 获取 BibTeX entry（最接近我们的格式），再按上面规则修改。避免从 arXiv 或 Semantic Scholar 直接拿，它们的格式不统一。
 
 其他拿不准的格式问题，可以看看 [Dataset Bias](https://arxiv.org/pdf/2403.08632) 和 [MAE](https://arxiv.org/abs/2111.06377) 是怎么做的。MAE 覆盖的情况很全，图表也很多。
 
@@ -208,7 +204,7 @@ Zhuang Liu Lab @ Princeton University
 
 ## **Appendix**
 
-**AP.1** **对 appendix 采用与正文相同的写作和排版标准。** 本指南中的所有规则——排版、图表、格式、段落结构——同样适用。
+**AP.1** **对 appendix 采用与正文相同的写作和排版标准。** 本指南中的所有规则（排版、图表、格式、段落结构）同样适用。
 
 
 **AP.2** 检查正文里提到的附录内容（例如 "see Appendix B"）确实存在，并且正文里改过的数字和名称，附录里也跟着改了。
@@ -223,7 +219,7 @@ Zhuang Liu Lab @ Princeton University
 **AP.5** **不要出现一页只有一个小图或小表、其余大片空白的情况。** 附录里图表多、文字少，LaTeX 自动排版很容易排出这种页面。要么让图表填满整页，要么手动调整排版（例如合并图表、加文字或调整大小）。
 
 
-**AP.6** 考虑在 section 边界使用 `\newpage` 来隔离排版影响。图表密集的 appendix 中移动一个图经常导致后续页面连锁排版问题。`\newpage` 可以防止这种连锁——但如果会导致前一页超过一半是空白，就不要用。
+**AP.6** 考虑在 section 边界使用 `\newpage` 来隔离排版影响。图表密集的 appendix 中移动一个图经常导致后续页面连锁排版问题。`\newpage` 可以防止这种连锁，但如果会导致前一页超过一半是空白，就不要用。
 
 
 **AP.7** 如果 appendix 较长（>5 页），在开头添加目录。使用 `\minitoc` 或手动列表配合 `\hyperref` 链接到各 appendix section。
@@ -257,7 +253,7 @@ Zhuang Liu Lab @ Princeton University
 **LLM.2** 投稿前先看清该会议对使用 LLM 的规定。不同会议、甚至同一会议的不同分会规定都不一样，有些要求你说明写论文时怎么用了 LLM。
 
 
-**LLM.3** 用 coding agent 检查整个论文项目。 按 [AI Paper Checking](https://github.com/zlab-princeton-internal/ai-paper-checking) 的做法：在论文项目文件夹里打开 coding agent（例如 Claude Code、Codex），让它检查论文。它会同时读 .tex 源文件和 PDF，找出语法错误、拼写错误、前后不一致，并逐条对照本指南检查。
+**LLM.3** 用 coding agent 检查整个论文项目。按 [AI Paper Checking](https://github.com/zlab-princeton-internal/ai-paper-checking) 的做法：在论文项目文件夹里打开 coding agent（例如 Claude Code、Codex），让它检查论文。它会同时读 .tex 源文件和 PDF，找出语法错误、拼写错误、前后不一致，并逐条对照本指南检查。
 
 
 **LLM.4** 用不止一个强模型或 agent 检查，并且多跑几次（每次开新的 session）。每次运行往往会发现新问题。
@@ -358,6 +354,5 @@ Zhuang Liu Lab @ Princeton University
 
 ## TODO
 
-- **格式统一**：每条规则用粗体写核心要求，后跟正常字体的简短解释。示例用可折叠的 `<details>` 展示。
 - **添加更多示例**：为更多规则添加正反示例（可折叠）。
-- **Dissemination 示例**：为 Dissemination 部分（D.*）补充好的 example——尤其是好的 blog、好的 Twitter/X thread、好的 project website。等成熟之后，考虑把 Dissemination 单独分出一个文档。
+- **Dissemination 示例**：为 Dissemination 部分（D.*）补充好的 example，尤其是好的 blog、好的 Twitter/X thread、好的 project website。等成熟之后，考虑把 Dissemination 单独分出一个文档。
