@@ -14,7 +14,7 @@ This guide was written for humans to read. Writing is itself a way of thinking: 
 
 You are welcome to break any rules here; trust your own judgment.
 
-It helps to read through this guide before you start writing, so we can get it right the first time. In our experience, even with a full draft ready, applying it fully often takes at least 5 days of full-time work, so start early.
+It helps to read through this guide before you start writing, so we can get it right the first time. If you start applying it after you have an initial draft ready, it will take days, not hours.
 
 ## **General Principles**
 
