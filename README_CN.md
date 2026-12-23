@@ -1,6 +1,6 @@
 # Writing Guide
 
-Zhuang Liu Lab @ Princeton University · By [Zhuang Liu](https://liuzhuang13.github.io/)
+Zhuang Liu Lab @ Princeton University · By [Zhuang Liu](https://liuzhuang13.github.io/) · [X](https://x.com/liuzhuang1234)
 
 [English Version](README.md)
 
